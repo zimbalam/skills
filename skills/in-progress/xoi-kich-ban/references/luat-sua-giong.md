@@ -26,7 +26,7 @@ Dùng viet-nhu-nguoi ở chế độ sửa bản nháp, chỉ kèm các luật c
   - "coi" → "xem", "trông"; "kêu" (gọi, bảo) → "bảo", "gọi"; "giỡn" → "đùa"; "thiệt" → "thật"
   - "ngộ" (lạ) → "lạ"; "im ru" → "im thin thít", "chẳng nói gì"; "hổng", "hông" → "không"
   - tiểu từ cuối câu: "nha" → "nhé", "ha" → "nhỉ", "á", "nè" → "đấy", "đây", hoặc bỏ
-- **Không đổi** "vào", "mang" hàng loạt: cả hai miền đều dùng, đổi ép dễ sai nghĩa ("mang dép", "mang tiếng").
+- **Không đổi** hàng loạt những từ hai miền đều dùng hoặc đổi nghĩa khi thay: "kêu" nghĩa là phát ra tiếng ("chuông kêu"), "bệnh" trong "bệnh viện", "coi" trong "coi chừng" nếu câu vẫn tự nhiên.
 - Câu dựng đà, câu chốt lặp ý, bài học.
 
 ## Ghi chú từ
