@@ -55,7 +55,7 @@ Số mới (tầng, bậc thang, tuổi, số nhà) phải khớp danh sách đ�
 3. Có cái giá: một con số hoặc mốc giờ, và có người có thể gặp nguy hoặc mất thứ không lấy lại được nếu sai luật.
 4. Cảnh đầu của đời sống dưới luật khiến người xem hỏi "lỡ sai thì sao?".
 
-Thiếu câu nào thì chỉnh ý tưởng rồi kiểm lại. Tập cuối mùa (tờ 13): người dùng duyệt trước tập đó kể một luật có sẵn hay kể việc ra đời điều 13.
+Thiếu câu nào thì chỉnh ý tưởng rồi kiểm lại. Tập cuối mùa (tờ 13 bị xé): người dùng duyệt trước hướng lời giải của tập đó theo [mạch mùa](references/mach-mua.md).
 
 ## 2. Chọn lời giải
 
@@ -157,14 +157,15 @@ Tập khép lại ở dòng bút đỏ. Câu hỏi hiện bằng chữ ở 2 gi�
 - Thêm câu MC nói thẳng người xem ("Bạn đoán xem.", "Khoan, còn nữa.").
 - Hỏi AI "bản này sẵn sàng chưa" hay dùng điểm 1 đến 10 để quyết duyệt.
 
-## Còn mở, chờ người dùng quyết
+## Đã chốt với người dùng (16/12/2026)
 
-- **Xưng "tôi" hay "em/mình":** Gemini cho rằng thiếu niên Hà Nội trên TikTok không xưng "tôi". Đang giữ "tôi" vì kể ngôi thứ nhất bằng "tôi" kèm thoại "tao/mày" là lối quen của truyện tuổi mới lớn, và đổi sẽ ảnh hưởng mọi tập. Cần người dùng nghe thử hai bản trước khi chốt.
-- **Câu hỏi lớn của mùa:** tờ 13 để trống (như hồ sơ) hay tờ 13 từng có chữ bị xé (Gemini đề xuất).
+- **Xôi kể xưng "tôi".** Thoại xưng theo vai ("tao/mày" với Nguyên). Không đổi sang "em" hay "mình".
+- **Câu hỏi lớn của mùa:** tờ điều 13 từng có chữ nhưng đã bị xé. Trên bảng nội quy còn mép giấy rách và cái ghim. Ai viết, viết gì, ai xé và vì sao là điều cả mùa hướng tới; xem [mạch mùa](references/mach-mua.md).
 
 ## Nhật ký sửa skill
 
 - 15/12/2026: bản đầu. Khung ghép, sổ manh mối, review logic, viet-nhu-nguoi kèm luật cấm, câu hỏi gợi ký ức (thắng 3 trên 3 truyện với cả hai giám khảo ở vòng thử mù 4). Chuyển giọng Bắc; ngân sách chữ theo tốc độ đo của giọng Minh Khôi.
+- 16/12/2026: người dùng chốt xưng "tôi" và tờ 13 từng có chữ bị xé.
 - 16/12/2026: thay chấm điểm bằng phép thử và luật dừng; thêm bước chọn lời giải, khoá đáp án, mạch mùa, thế giới miền Bắc, vòng học khán giả, ba file prompt cho ChatGPT và Gemini. Nguồn: phép đoán mù trên tập điều 9 (cả hai AI đoán trúng lời giải từ nửa đầu), phản biện của ChatGPT về quy trình và của Gemini về khán giả, hai vòng soát bản nháp.
 
 Nguồn ý tưởng: nhịp đo của [In This Town story skill](https://github.com/viewgum/in-this-town-story-skill) (CC BY 4.0); sổ cài và trả, chốt dữ kiện từ webnovel-writer và graphify-novel (chỉ mượn ý); sửa giọng bằng [viet-nhu-nguoi](https://github.com/anhnx000/viet-nhu-nguoi) (MIT).

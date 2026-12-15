@@ -4,7 +4,9 @@
 
 - Mỗi tập trọn vẹn với người mới xem lần đầu: khoảng 95% chuyện riêng, 5% móc nối. Không tóm tắt tập trước.
 - Móc nối chỉ qua: nhân vật của tập khác đi ngang trong cảnh hài, câu móc cuối tập (nếu tập sau có chỗ trả), và tờ điều 13.
-- Câu hỏi lớn của mùa: tờ 13 (đang chờ người dùng chọn: "để trống, ai sẽ viết lên đó" như hồ sơ hiện tại, hay "từng có chữ bị xé/gạch" như Gemini đề xuất). Gợi một câu mỗi 2–3 tập, trả lời ở tập cuối. Hướng "Xôi viết điều 13" (ChatGPT) là ứng viên, chưa chốt.
+- Câu hỏi lớn của mùa (người dùng chốt 16/12): tờ điều 13 từng có chữ nhưng đã bị xé, trên bảng chỉ còn mép giấy rách dưới cái ghim. Ba câu hỏi treo: tờ ấy viết gì, ai viết, ai xé và vì sao. Trả lời ở tập cuối; lời giải vẫn phải là chuyện người thật và qua bước chọn lời giải.
+- Cách gợi: mép giấy rách có mặt trên hình ở mọi tập có bảng nội quy, lời không nhắc. Cứ 2–3 tập mới có một câu nhắc bằng lời, mỗi lần thêm đúng một dữ kiện nhỏ (màu mực còn sót, ai tránh nhìn chỗ ấy, ai từng thấy tờ giấy). Ghi từng dữ kiện vào sổ manh mối chung, mục "Còn treo", để tập cuối trả đủ và không mâu thuẫn.
+- Không để tập nào phụ thuộc tờ 13 để hiểu chuyện của nó.
 - Nhãn tập: "Tập N · Điều số X" (tập ra mắt "Tập 1 · Điều số 9").
 - Ít nhất 4/13 tập có mối nguy vật lý hoặc an ninh thật (ngập, cháy, điện, kẹt thang, kẻ gian). Không để cả mùa là bí mật tình cảm.
 - Kiểu bi ("người viết luật mất người thân") tối đa 2 lần cả mùa, không hai tập liền. Xen kẽ bi, hài, căng.

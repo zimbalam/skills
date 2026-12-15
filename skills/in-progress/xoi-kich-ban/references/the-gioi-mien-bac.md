@@ -11,7 +11,7 @@
 
 - Gọi theo tên và vai: bà Hằng, bác Tuấn, cô Hạnh, ông Toàn, chú Khoa, chị Thanh. Không gọi theo thứ trong nhà kiểu Nam Bộ (bà Sáu, ông Ba).
 - Nhân vật gốc Nam hay Trung: nói rõ quê một câu, tối đa một nhân vật.
-- Xôi kể xưng "tôi" (Gemini đề xuất "em/mình"; giữ "tôi" cho tới khi người dùng nghe thử và chọn khác); Xôi và Nguyên nói "tao/mày".
+- Xôi kể xưng "tôi" (người dùng chốt 16/12); Xôi và Nguyên nói "tao/mày".
 
 ## Đời sống nên dùng
 

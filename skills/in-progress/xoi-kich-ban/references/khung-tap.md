@@ -18,7 +18,7 @@ Tỉ lệ tính theo số tiếng của lời đọc, theo ngân sách chữ ở
 
 Phần sau khi gỡ nút (từ đầu nhịp 10 đến hết tập) không quá khoảng 15% lời đọc.
 
-Tập cuối mùa: nếu người dùng chọn kể việc ra đời điều 13, nhịp 1–2 thay bằng cảnh tờ 13 còn trống và câu hỏi ai sẽ viết; các nhịp sau giữ nguyên.
+Tập cuối mùa: nhịp 1–2 thay bằng cảnh mép giấy rách của tờ 13 và câu hỏi tờ ấy từng viết gì; các nhịp sau giữ nguyên.
 
 **Câu hỏi bình luận**: theo mục "Câu hỏi cuối" trong SKILL.md. Tập khép lại ở dòng bút đỏ; câu hỏi hiện bằng chữ ở 2 giây cuối và ở bình luận ghim.
 
