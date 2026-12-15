@@ -2,9 +2,9 @@
 
 Có hai thứ: **bảng nháp** của tập đang viết, và **sổ chung** của cả series đặt cạnh hồ sơ series.
 
-- Bước 2: lập bảng nháp theo mẫu dưới, ghi nhịp hoặc cảnh cài và trả. Viết xong thì cập nhật theo câu thực tế.
-- Bước 4: gửi bảng nháp kèm kịch bản cho review.
-- Bước 8: sau khi người dùng đồng ý ghi dữ kiện, tạo sổ chung nếu chưa có, hoặc chép bảng của tập vào sổ chung.
+- Bước 3: lập bảng nháp theo mẫu dưới, ghi nhịp hoặc cảnh cài và trả. Viết xong thì cập nhật theo câu thực tế.
+- Bước 5: gửi bảng nháp kèm kịch bản cho lượt soát logic.
+- Bước 10: sau khi người dùng đồng ý ghi dữ kiện, tạo sổ chung nếu chưa có, hoặc chép bảng của tập vào sổ chung.
 
 ## Mẫu
 

@@ -14,6 +14,8 @@ Dùng viet-nhu-nguoi ở chế độ sửa bản nháp, chỉ kèm các luật c
 6. Thêm "cứ", "mới", "phải", "hễ" khi bản nháp không có ý lặp lại hay bắt buộc (ChatGPT bắt lỗi này là đổi nghĩa nhẹ).
 7. Dùng "chẳng" dày: nghe già hơn tuổi 15, ưu tiên "không" hoặc "chả". Không gọi nhân vật là "ông ta", "bà ta": gọi tên hoặc "ông ấy", "bà ấy".
 
+8. Lạm dụng tiếng lóng: mỗi tập tối đa một hai từ lóng, người miền Nam vẫn phải hiểu.
+
 ## Soát tạm khi chưa gọi được viet-nhu-nguoi
 
 Đọc to từng câu, sửa khi gặp:
@@ -32,12 +34,13 @@ Dùng viet-nhu-nguoi ở chế độ sửa bản nháp, chỉ kèm các luật c
   - loại từ "cây" cho dụng cụ, đồ vật dài → "cái" ("cái cờ lê", "cái cột", "cái kéo"); "xách" đồ không có quai → "cầm", "mang"
   - "vậy" → "thế", "đó" → "ấy", "đấy" ở chỗ nói miệng; "nhắn tôi", "gọi tôi" → "nhắn cho tôi", "gọi cho tôi"
   - tiểu từ: "nha" → "nhé" hoặc "nhá" (dùng thưa, tránh giọng MC), "ha" → "nhỉ", "á" giữa câu → "ấy" hoặc bỏ, "nè" → "này"
-- **Không đổi** hàng loạt những từ hai miền đều dùng hoặc đổi nghĩa khi thay: "kêu" nghĩa là phát ra tiếng, "bệnh" trong "bệnh viện", "bệnh tim", "chén trà", "nón lá", "rớt mạng", "tới" (người Bắc vẫn dùng), "coi chừng". Giữ "lèo nhèo" vì đó là tên kênh và tật của Xôi.
+- **Không đổi** hàng loạt những từ hai miền đều dùng hoặc đổi nghĩa khi thay: "kêu" nghĩa là phát ra tiếng, "bệnh" trong "bệnh viện", "bệnh tim", "chén trà", "nón lá", "rớt mạng", "tới" (người Bắc vẫn dùng), "coi chừng". Giữ "coi như", "trông coi", "chén rượu", "cây số". Giữ "lèo nhèo" vì đó là tên kênh và tật của Xôi (Gemini đề xuất "léo nhéo", không theo).
+- **Nối thoại cứng:** "Thằng Nguyên nhắn tôi:" đổi thành "Thằng Nguyên nhắn sang:" hoặc "nhắn cho tôi".
 - Câu dựng đà, câu chốt lặp ý, bài học.
 
 ## Ghi chú từ
 
 - "Đồ xôi" (hấp xôi bằng chõ) là cách nói tự nhiên ở miền Bắc, dùng được trong lời Xôi. Đừng sửa thành "đổ xôi".
 - Từ giọng AI hay đọc sai thì đổi cách nói, giữ nghĩa: tập 9, giọng bà Hằng đọc "vạch" thành "vặt" ở 13/14 bản thu, nên câu thoại đổi sang "mốc đỏ". Kiểm phiên âm từng câu có từ khoá manh mối.
-- Số nhà giọng Bắc đọc "linh": "1203" là "mười hai linh ba".
+- Số nhà giọng Bắc đọc "linh": "1203" là "mười hai linh ba". Cư dân cũng đọc từng chữ số ("bảy không bốn"); chọn một kiểu cho mỗi căn, ghi vào hồ sơ và giữ suốt series. Không đọc như số tiền.
 - Giữ các con số đã ghi trong hồ sơ series.

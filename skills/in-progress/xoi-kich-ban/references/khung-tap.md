@@ -1,28 +1,33 @@
-# Khung tập (khung ghép)
+# Khung tập
 
-Mở đầu bằng một hành động lạ (thường là cảnh phá luật) và lời hứa; mốc giờ đặt sau. Nửa sau theo nhịp đo của dạng truyện "Ở thị trấn này". Khung ghép thắng ở điểm hook và là một thành phần của quy trình thắng vòng thử mù cuối.
-
-Tỉ lệ tính trên lời sẽ đọc, gồm cả câu hỏi cuối, theo ngân sách chữ ở bước 3 của SKILL.md (hiện khoảng 430 đến 520 tiếng). Đếm số và chữ viết tắt theo cách đọc thành tiếng, bỏ chữ chỉ hiện trên màn hình. Các mốc là vùng đặt nhịp, có thể chồng nhau. Kiểm riêng ba giây đầu theo tốc độ đọc thật của giọng đã khoá.
+Tỉ lệ tính theo số tiếng của lời đọc, theo ngân sách chữ ở bước 4 của SKILL.md (giọng đang khoá: khoảng 430 đến 520 tiếng). Mốc giây tính cho bản khoảng 2:15. Đếm số và chữ viết tắt theo cách đọc thành tiếng, bỏ chữ chỉ hiện trên màn hình.
 
 | # | Nhịp | Vị trí | Việc phải làm |
 |---|---|---|---|
-| 1 | Câu phá luật | 0 đến 5% | Câu 1 (ba giây đầu, 10 đến 14 tiếng): hành động lạ, điều cấm hay mâu thuẫn khiến người nghe hỏi "ủa, sao vậy?", thường là Xôi đang phá hoặc suýt phá điều luật. Mốc giờ, ngày và bối cảnh đặt sau phần lạ. Câu 2: lời hứa có con số ("47 phút sau, cả tầng 10 hiểu..."), không lộ lời giải. Chữ trên màn hình giây đầu 5 đến 8 chữ, nêu cú phá luật, không chép nguyên câu đọc. |
-| 2 | Đọc điều luật | 5 đến 10% | "Nội quy số X: ..." gọn một câu, rồi cái giá hoặc cách luật vận hành. |
-| 3 | Đời sống dưới luật | 8 đến 16% | Ba bốn cảnh cư dân tuân luật một cách buồn cười, gọi theo vai hoặc tên đã có (bác Tuấn, chú Khoa, shipper). Một tin đồn rợn nhưng không có ma thật. |
-| 4 | Xôi | 9 đến 20% | Lồng câu "Tôi là Xôi Thịt, 15 tuổi, 68 cân" vào một tình huống đang diễn ra, cùng đúng cái tật sẽ thành chìa khoá. Không dừng truyện để đọc lý lịch. |
-| 5 | Cài manh mối | 15 đến 33% | Hai đến sáu chi tiết (thói quen, câu nói, đồ vật, nét chữ trên mảnh giấy điều luật), lồng vào cảnh, không liệt kê khô. Mỗi cái nói một lần, rõ ràng. Cài sẵn chi tiết twist cần. Khoảng 15 đến 25% (giây 20 đến 35) phải có một móc giữ chân nhẹ: chi tiết rợn hoặc một pha suýt dính luật. |
-| 6 | Rắc rối | khoảng 35% | "Cho tới tối thứ ..." quay luật vào một người, đồng hồ bắt đầu chạy. |
-| 7 | Tệ hơn | 35 đến 62% | Mỗi cách thử thất bại vì một lý do luật đưa ra. Có một khoảnh khắc Xôi suýt làm sai (suýt bấm, suýt bỏ đi). Đếm to hoặc báo giờ ("11 giờ 20, rồi 11 giờ 40"). |
-| 8 | Ý tưởng | khoảng 64% | Một manh mối đã cài được nhìn theo cách mới, nói bằng một câu thường. |
-| 9 | Lật | 64 đến 80% | Xôi dùng luật chống lại chính nó, bằng tật của mình. Twist (ai viết luật, vì sao) rơi khoảng 72 đến 80%, chừa chỗ cho nhịp cảm xúc phía sau; không đẩy twist sát cuối. |
-| 10 | Trả | 80 đến 93% | Cứu được, rồi một khoảnh khắc người gọn: một hành động nhỏ, một câu thoại cộc mà thương, một câu đùa đỡ ngại. Tả điều xảy ra, không để Xôi tự thuyết minh cảm xúc ("lúc đó tôi mới hiểu...", "nước mắt tôi rơi..."). |
-| 11 | Bình thường mới | 93 đến 100% | Luật vẫn còn nhưng đổi một chút, thường qua dòng bút đỏ của mẹ ("Đã kiểm chứng. ..."). Rồi câu hỏi cuối. |
+| 1 | Câu mở | 0–3% (0–5 giây) | Câu 1: hành động lạ, điều cấm hay mâu thuẫn hiện ra trong 10 đến 14 tiếng đầu (thường là cảnh phá hoặc suýt phá luật, có người sắp gặp nguy); mốc giờ và bối cảnh đặt sau phần lạ. Câu 2: lời hứa có con số, không gợi nguồn gốc bí ẩn, khớp diễn biến thật. [HÌNH]/[SFX] ngay giây đầu. |
+| 2 | Đọc điều luật | 3–8% | "Điều số X của Chung cư Ánh Sáng: ..." một câu, rồi cái giá. |
+| 3 | Đời sống dưới luật | 8–22% | Ít nhất 2 cảnh hài có thật, nhìn thấy được. Khi phải cắt cho vừa độ dài, cắt câu giải thích trước, không cắt hai cảnh này. Được phép một nhân vật đi ngang cho tập khác (ghi mầm vào bảng mạch mùa). Gợi nghi phạm giả. |
+| 4 | Xôi | lồng trong nhịp 3–5, tối đa 1–2 câu | "Tôi là Xôi Thịt, 15 tuổi, 68 cân" gắn vào một hành động hoặc so sánh buồn cười có số, nói đúng tật sẽ thành chìa khoá. Không thành nhịp riêng dài. |
+| 5 | Cài manh mối | 15–28% | 2–4 manh mối cài bằng lời, hình hoặc âm thanh, mỗi cái đưa ra một lần. Ít nhất một manh mối chỉ thể hiện bằng hình, lời kể không đọc. Manh mối thật đặt cạnh cảnh hài hoặc nghi phạm giả. |
+| 6 | Rắc rối | ~28–30% (~0:40) | Quay luật vào một người cụ thể. Đồng hồ bắt đầu chạy. |
+| 7 | Tệ hơn | 30–62% | Ít nhất một lần thử thất bại và một lần Xôi suýt làm sai. Báo giờ hoặc đếm. Không quá 15 giây liền chỉ giải thích. |
+| 8 | Ý tưởng | ~64% | Một manh mối đã cài được nhìn theo cách mới, nói bằng một câu thường. |
+| 9 | Lật và vỡ lẽ | 64–85% | Xôi dùng tật của mình để gỡ, có cái giá cho Xôi. Lý do của luật bật ra ngay trong hoặc sát lúc gỡ: nguyên nhân và cơ chế hiểu được trong tối đa 2 câu. [SFX]/[HÌNH] đổi nhịp. |
+| 10 | Trả | 85–93% | Một câu thoại, cử chỉ hoặc câu đùa đọng lại. Tả điều xảy ra, không để Xôi tự thuyết minh cảm xúc ("lúc ấy tôi mới hiểu..."). |
+| 11 | Đóng tập | 93–100% | Dòng bút đỏ của mẹ ("Đã kiểm chứng. ..."), nghi thức cố định của series. Có thể thêm một câu móc sang điều khác trong cùng hơi (tổng hai câu khoảng 20 tiếng) nếu tập sau có chỗ trả. Cắt dứt khoát. |
+
+Phần sau khi gỡ nút (từ đầu nhịp 10 đến hết tập) không quá khoảng 15% lời đọc.
+
+Tập cuối mùa: nếu người dùng chọn kể việc ra đời điều 13, nhịp 1–2 thay bằng cảnh tờ 13 còn trống và câu hỏi ai sẽ viết; các nhịp sau giữ nguyên.
+
+**Câu hỏi bình luận**: theo mục "Câu hỏi cuối" trong SKILL.md. Tập khép lại ở dòng bút đỏ; câu hỏi hiện bằng chữ ở 2 giây cuối và ở bình luận ghim.
 
 ## Kiểm nhanh sau khi dàn
 
-- 10 đến 14 tiếng đầu đã lộ điều lạ chưa, câu 2 có lời hứa có số không? Lời hứa có khớp diễn biến thật không (người, hành động, kết quả, số phút)?
-- Mọi manh mối ở nhịp 5 đều được trả ở nhịp 8 đến 11?
-- Ai xuất hiện "đúng lúc" (bảo vệ, xe cấp cứu) phải có lý do đã cài (ví dụ tiếng điện thoại bàn cài từ trước, cô Hạnh gọi phòng bảo vệ).
+- File đáp án đã khoá chưa (câu hỏi của tập, đáp án chính, nhịp sớm nhất được nối ra, nghi phạm giả, mắt xích thiết yếu)?
+- Đọc riêng 2 câu đầu: người xem có trỏ được vào nhân vật gây ra bí ẩn không?
+- Mỗi chi tiết có việc chưa? Mỗi manh mối của nút chính đã được trả?
+- Ai xuất hiện "đúng lúc" phải có lý do đã cài. Mẹ đã xuất hiện trước dòng bút đỏ chưa?
+- Dòng bút đỏ không mâu thuẫn với lý do của luật, và ngoại lệ ghi trong đó không để tình huống từng sinh ra luật xảy ra lại.
 - Vật cản có được xử lý không (có chìa khoá mà cửa cài xích bên trong thì ai tháo xích?).
-- Ngoại lệ ở dòng bút đỏ không được để tình huống từng sinh ra luật xảy ra lại (luật cấm hát vì ông Toàn đi lạc, thì ngoại lệ phải nói rõ ai hát, giờ nào, ở đâu).
-- Câu chốt không đổi nghĩa của luật một cách vô tình.
+- Phép bỏ tật: giữ nguyên hoàn cảnh, bỏ tật đã cài của Xôi; mắt xích nào của cách gỡ mất đi? Không mắt xích nào mất thì tật chưa phải chìa khoá.
