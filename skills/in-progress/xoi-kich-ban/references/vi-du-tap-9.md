@@ -19,12 +19,12 @@ Mẫu tạm, bản đề xuất 16/12/2026. Khi người dùng duyệt bản cu�
 | "Mẹ tôi là y tá" không có việc | Cả hai AI hỏi chi tiết này để làm gì | Chi tiết nào cũng phải có việc; mẹ xuất hiện bằng quyển sổ và cái bút đỏ, cài luôn cho câu kết |
 | Hai cảnh hài bị cắt vì độ dài | Gemini: 30 giây đầu thiếu tiếng cười | Ít nhất 2 cảnh hài trước nhịp rắc rối; cắt câu giải thích, không cắt cảnh hài |
 | "Năm 1999" | Gợi lũ miền Trung; tuổi toà nhà dễ bị soi | Không gắn năm có thật |
-| Xôi dùng điều chưa được cài (ống thông xuống hầm, tiếng gõ nghe rõ ở dưới) | ChatGPT và Gemini cùng ghi "vắng" ở lượt kiểm mắt xích | Cài bằng một thói quen của Xôi: sáng nào cũng gõ ống gọi Nguyên |
+| Xôi dùng điều chưa được cài (ống thông xuống hầm, tiếng gõ nghe rõ ở dưới) | ChatGPT và Gemini cùng ghi "vắng" ở lượt kiểm mắt xích | Cài bằng một trò nghịch của Xôi (gõ thìa vào ống, chú Khoa dưới hầm giật mình). Bản cài bằng thói quen "gõ ống gọi Nguyên" làm cả hai AI đoán ra cách gỡ: cài mắt xích qua một người khác với người sẽ được cứu |
 | Dòng bút đỏ "Người gõ dự bị: Xôi" giao việc báo lũ cho một đứa 15 tuổi | ChatGPT gắn nhãn sai an toàn | Người lớn lắp còi báo lũ; dòng bút đỏ chỉ còn là câu đùa |
 | 28 giây liền không có hình mới | Gemini, lượt soát khán giả | Mỗi đoạn lời có một dòng [HÌNH] |
 | Câu hỏi hai phe đọc sau dòng bút đỏ | Gemini thấy mùi bài học | Khép ở bút đỏ; câu hỏi ra chữ trên màn hình |
 
-## Kịch bản (bản đề xuất 16/12, 547 tiếng)
+## Kịch bản (bản đề xuất 16/12 sau 2 vòng sửa, 547 tiếng)
 
 [HÌNH: cầu thang bộ ban đêm, cả toà ôm đồ chạy LÊN, một thằng bé len ngược XUỐNG] [SFX: ba tiếng kim loại vang dội khắp toà]
 Cả chung cư chạy lên sân thượng, riêng thằng Nguyên lao xuống hầm. Hai giờ sáng, ba tiếng kẻng vừa dứt.
@@ -41,8 +41,8 @@ Mà lạ ở chỗ, chả ai biết cái kẻng treo ở đâu. Thằng Nguyên 
 Tôi là Xôi Thịt, 15 tuổi, 68 cân. Cùng đoạn thang lên sân thượng, tôi leo mất 6 phút. Bà Hằng tầng 12, 81 tuổi, leo hết có 3 phút.
 [HÌNH: chia đôi màn hình, bà Hằng đã tới nơi, Xôi còn bám lan can thở]
 
-Toà này có một đường ống sắt cũ chạy dọc tường, từ sân thượng xuống tận hầm. Sáng nào tôi cũng gõ hai cái vào đấy, thằng Nguyên ở tầng dưới nghe thấy là xách cặp ra.
-[HÌNH: Xôi gõ ống ở hành lang; cắt xuống hầm xe, xe của Nguyên dựng cạnh chính đường ống ấy]
+Toà này có một đường ống sắt cũ chạy dọc tường, từ sân thượng xuống tận hầm. Có lần tôi cầm thìa gõ thử một cái ở tầng 10, dưới hầm chú Khoa giật bắn cả người.
+[HÌNH: Xôi cầm thìa gõ ống ở hành lang; cắt xuống hầm xe, chú Khoa giật mình giữa dãy xe máy dựng dọc đường ống]
 
 Đêm nào bà Hằng cũng cầm ống nhòm soi ra cái cột đo nước có vạch sơn đỏ ngoài sông. Suốt 147 ngày, cứ đi qua là tôi lèo nhèo hỏi sao bà cứ canh cái vạch đỏ. Bà chả nói gì.
 [HÌNH: bà Hằng bên cửa sổ, ống nhòm, ngoài xa là cột đo nước]
@@ -83,3 +83,13 @@ Ghi chú đọc: 704 đọc "bảy không bốn". Nghỉ khoảng 1 giây sau "T
 - Nhịp sớm nhất được nối ra bất ngờ phụ: lúc Xôi đứng thở ở tầng 12.
 - Nghi phạm giả: chú Khoa bảo vệ với cái tuýp sắt.
 - Mắt xích thiết yếu: đường ống sắt chạy dọc toà, qua nhà bà Hằng, xuống tận hầm; tiếng gõ trong ống đủ to ở hầm; Xôi có mặt ở tầng 12; Nguyên đang ở dưới hầm.
+
+## Kết quả phép thử qua các vòng
+
+| Bản | Đoán ra bất ngờ phụ | Đoán ra đáp án chính | Mắt xích thiếu |
+|---|---|---|---|
+| Sửa lần đầu | 1/2 | 0/2 | có |
+| Vòng sửa 1 | 1/2 | 2/2 | không |
+| Vòng sửa 2 | 2/2 ở mức 60 đến 65%, không chắc | 1/2, chưa chắc gõ cho ai nghe | không |
+
+Bài học: công bằng và bất ngờ kéo ngược nhau. Cài mắt xích càng rõ thì càng dễ đoán; chỗ cân bằng là cài đủ mọi mắt xích nhưng tách rời nhau và gắn vào cảnh hài.
