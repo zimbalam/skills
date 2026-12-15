@@ -10,9 +10,9 @@ Dùng viet-nhu-nguoi ở chế độ sửa bản nháp, chỉ kèm các luật c
 2. Thêm câu nói thẳng người xem kiểu MC ("Bạn đoán coi.", "Khoan, còn nữa.", "Nghe vô lý hông?").
 3. Ép phương ngữ: thêm từ địa phương hay tiểu từ chỉ để câu nghe "Bắc hơn" ("nhé", "cơ", "đấy", "chứ lị" dày đặc). Xưng hô theo vai và thẻ giọng; gọi người lớn tuổi là "bà", "ông". Bài học thử mù vòng 2 (khi Xôi còn giọng Nam): ép phương ngữ, như 10 lần "bả" và 5 lần "hổng" trong một tập, bị cả hai giám khảo chê. Từ nào làm giọng AI đọc sai thì sửa ngay tại câu đó.
 4. Xếp liền ba câu trở lên chỉ có 2 đến 3 chữ. Chỉ giữ câu ngắt ở 1 đến 2 điểm rơi thật (câu bật mí, câu chốt cao trào, như "Tầng 7. Ting."). Nghe mù bằng giọng Bắc (Gemini, 5 lượt, 15/12): câu ngắn thắng ở nhịp hành động và câu bật mí (ba cú gõ 5/5, "Cái kẻng là bà Hằng" 3/5); khoảnh khắc bị cắt ngang thì một câu "vừa... thì..." tự nhiên hơn (3/5). Các đoạn tả còn lại nối bằng dấu phẩy và từ nối; trên chữ, giữ mọi chuỗi câu ngắt bị chấm tụt khoảng 1 điểm. Tránh chuỗi "vì... nên... nhưng..." (nghe văn viết).
+5. Bỏ chi tiết tạo cảm xúc hoặc câu thoại đặc trưng của nhân vật.
 6. Thêm "cứ", "mới", "phải", "hễ" khi bản nháp không có ý lặp lại hay bắt buộc (ChatGPT bắt lỗi này là đổi nghĩa nhẹ).
 7. Dùng "chẳng" dày: nghe già hơn tuổi 15, ưu tiên "không" hoặc "chả". Không gọi nhân vật là "ông ta", "bà ta": gọi tên hoặc "ông ấy", "bà ấy".
-5. Bỏ chi tiết tạo cảm xúc hoặc câu thoại đặc trưng của nhân vật.
 
 ## Soát tạm khi chưa gọi được viet-nhu-nguoi
 
