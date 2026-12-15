@@ -75,7 +75,7 @@ Lập sổ manh mối nháp của tập theo [sổ manh mối](references/so-man
 
 ## 4. Viết nháp
 
-**Độ dài** đặt theo giây, không theo số chữ: lời đọc khoảng 2:00 đến 2:30, cả tập (đoạn nhá, thẻ kết) dưới 2:45. Ngân sách chữ = số giây lời đọc × tốc độ đo được của giọng đang khoá × 0,82 đến 0,88 (trừ khoảng lặng và tiếng động). Mốc đo hiện tại (giọng Minh Khôi, tập điều 9 đọc đầy đủ): 3,98 tiếng mỗi giây phần lời, 468 tiếng ra 2:14,6 cả bản có thoại. Ngân sách hiện là khoảng 430 đến 520 tiếng. Đổi giọng hay cài đặt thì đo lại. Đếm theo lời đọc thật, số đổi thành chữ. Không tăng tốc giọng đã khoá để chữa dài. Vượt ngân sách thì cắt câu giải thích trước; không cắt manh mối, câu cài hay hai cảnh hài.
+**Độ dài** đặt theo giây, không theo số chữ: lời đọc khoảng 2:00 đến 2:30, cả tập (đoạn nhá, thẻ kết) dưới 2:45. Ngân sách chữ = số giây lời đọc × tốc độ đo được của giọng đang khoá × 0,82 đến 0,88 (trừ khoảng lặng và tiếng động). Mốc đo hiện tại (giọng Minh Khôi, tập điều 9 đọc đầy đủ): 3,98 tiếng mỗi giây phần lời, 468 tiếng ra 2:14,6 cả bản có thoại. Ngân sách hiện là khoảng 430 đến 520 tiếng. Đổi giọng hay cài đặt thì đo lại. Đếm theo lời đọc thật, số đổi thành chữ. Không tăng tốc giọng đã khoá để chữa dài, và không viết dày chữ hơn để đuổi theo tốc độ đọc của kênh khác: thứ cần giữ là mật độ sự kiện, cứ khoảng 10 giây có một việc mới, một tiếng cười hoặc một hình mới (người dùng chốt 16/12). Vượt ngân sách thì cắt câu giải thích trước; không cắt manh mối, câu cài hay hai cảnh hài.
 
 **Câu chữ**
 
