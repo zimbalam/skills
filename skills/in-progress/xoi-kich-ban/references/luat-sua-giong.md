@@ -1,6 +1,6 @@
 # Luật cấm khi sửa giọng
 
-Dùng viet-nhu-nguoi ở chế độ sửa bản nháp, chỉ kèm các luật cấm dưới đây. Trong thử mù, viet-nhu-nguoi dùng gần như nguyên bản thắng bộ humanizer tiếng Việt tự viết, và thắng cả bản có thêm luật kênh kiểu câu nói thẳng người xem và ép phương ngữ. Bản thắng vòng cuối dùng viet-nhu-nguoi kèm luật cấm.
+Dùng viet-nhu-nguoi ở chế độ sửa bản nháp, chỉ kèm các luật cấm dưới đây. Thử mù giọng Bắc 15/12 (3 truyện): viết lại tự nhiên theo cách này được Gemini chấm 7,7 so với 5,3 của cách chỉ đổi từng từ Nam sang Bắc, và ChatGPT không thấy đổi dữ kiện. Danh sách từ bên dưới chỉ dùng để soát lần cuối, không thay cho bước viết lại. Trong thử mù, viet-nhu-nguoi dùng gần như nguyên bản thắng bộ humanizer tiếng Việt tự viết, và thắng cả bản có thêm luật kênh kiểu câu nói thẳng người xem và ép phương ngữ. Bản thắng vòng cuối dùng viet-nhu-nguoi kèm luật cấm.
 
 Đưa cho viet-nhu-nguoi bối cảnh: đây là lời đọc thành tiếng bằng giọng AI, người kể là thiếu niên Hà Nội 15 tuổi (giọng Bắc), người nghe là khán giả TikTok Việt Nam.
 
@@ -9,7 +9,9 @@ Dùng viet-nhu-nguoi ở chế độ sửa bản nháp, chỉ kèm các luật c
 1. Đổi dữ kiện: số, tên, tuổi, mốc giờ, số nhà, manh mối, thứ tự sự việc, ai nói câu nào.
 2. Thêm câu nói thẳng người xem kiểu MC ("Bạn đoán coi.", "Khoan, còn nữa.", "Nghe vô lý hông?").
 3. Ép phương ngữ: thêm từ địa phương hay tiểu từ chỉ để câu nghe "Bắc hơn" ("nhé", "cơ", "đấy", "chứ lị" dày đặc). Xưng hô theo vai và thẻ giọng; gọi người lớn tuổi là "bà", "ông". Bài học thử mù vòng 2 (khi Xôi còn giọng Nam): ép phương ngữ, như 10 lần "bả" và 5 lần "hổng" trong một tập, bị cả hai giám khảo chê. Từ nào làm giọng AI đọc sai thì sửa ngay tại câu đó.
-4. Xếp liền ba câu trở lên chỉ có 2 đến 3 chữ. Giữ nhịp dừng có chủ ý ở cao trào ("Tầng 7. Ting."), còn lại nối câu theo ý.
+4. Xếp liền ba câu trở lên chỉ có 2 đến 3 chữ. Chỉ giữ câu ngắt ở 1 đến 2 điểm rơi thật (câu bật mí, câu chốt cao trào, như "Tầng 7. Ting."). Chuỗi tả âm thanh hay hành động thì nối bằng dấu phẩy và từ nối: thử mù giọng Bắc 15/12 cho thấy giữ hết các chuỗi câu ngắt làm giọng AI đọc giật cục, tụt độ tự nhiên khoảng 1 điểm.
+6. Thêm "cứ", "mới", "phải", "hễ" khi bản nháp không có ý lặp lại hay bắt buộc (ChatGPT bắt lỗi này là đổi nghĩa nhẹ).
+7. Dùng "chẳng" dày: nghe già hơn tuổi 15, ưu tiên "không" hoặc "chả". Không gọi nhân vật là "ông ta", "bà ta": gọi tên hoặc "ông ấy", "bà ấy".
 5. Bỏ chi tiết tạo cảm xúc hoặc câu thoại đặc trưng của nhân vật.
 
 ## Soát tạm khi chưa gọi được viet-nhu-nguoi
@@ -30,7 +32,7 @@ Dùng viet-nhu-nguoi ở chế độ sửa bản nháp, chỉ kèm các luật c
   - loại từ "cây" cho dụng cụ, đồ vật dài → "cái" ("cái cờ lê", "cái cột", "cái kéo"); "xách" đồ không có quai → "cầm", "mang"
   - "vậy" → "thế", "đó" → "ấy", "đấy" ở chỗ nói miệng; "nhắn tôi", "gọi tôi" → "nhắn cho tôi", "gọi cho tôi"
   - tiểu từ: "nha" → "nhé" hoặc "nhá" (dùng thưa, tránh giọng MC), "ha" → "nhỉ", "á" giữa câu → "ấy" hoặc bỏ, "nè" → "này"
-- **Không đổi** hàng loạt những từ hai miền đều dùng hoặc đổi nghĩa khi thay: "kêu" nghĩa là phát ra tiếng, "bệnh" trong "bệnh viện", "bệnh tim", "chén trà", "nón lá", "rớt mạng", "tới" và "chẳng" (người Bắc vẫn dùng), "coi chừng". Giữ "lèo nhèo" vì đó là tên kênh và tật của Xôi.
+- **Không đổi** hàng loạt những từ hai miền đều dùng hoặc đổi nghĩa khi thay: "kêu" nghĩa là phát ra tiếng, "bệnh" trong "bệnh viện", "bệnh tim", "chén trà", "nón lá", "rớt mạng", "tới" (người Bắc vẫn dùng), "coi chừng". Giữ "lèo nhèo" vì đó là tên kênh và tật của Xôi.
 - Câu dựng đà, câu chốt lặp ý, bài học.
 
 ## Ghi chú từ
