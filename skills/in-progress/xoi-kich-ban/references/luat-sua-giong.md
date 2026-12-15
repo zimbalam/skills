@@ -20,13 +20,17 @@ Dùng viet-nhu-nguoi ở chế độ sửa bản nháp, chỉ kèm các luật c
 - **Sách vở và văn AI sến:** "tuyệt đối không", "không thôi", "đôi mắt tròn xoe", "Dĩ nhiên là", "bất giác", "khẽ", "chợt nhận ra", "lặng người", "sống mũi cay cay", "ớn lạnh chạy dọc sống lưng", "một cách kỳ lạ".
 - **Từ miền Nam lọt vào lời Xôi** (Xôi giọng Bắc từ 15/12; chỉ đổi khi đúng nghĩa ở cột trái):
   - "ký" (cân nặng) → "cân": câu cửa miệng là "68 cân"
-  - "vô" → "vào", "rớt" → "rơi", "lượm" → "nhặt", "quăng" → "vứt", "té" → "ngã"
-  - "ba" (cha) → "bố", "má" → "mẹ", "chén" → "bát", "ly" → "cốc", "muỗng" → "thìa", "nón" → "mũ"
-  - "cúp điện" → "mất điện", "thì ra" → "hoá ra", "bệnh" → "ốm" (nghĩa là bị bệnh)
-  - "coi" → "xem", "trông"; "kêu" (gọi, bảo) → "bảo", "gọi"; "giỡn" → "đùa"; "thiệt" → "thật"
-  - "ngộ" (lạ) → "lạ"; "im ru" → "im thin thít", "chẳng nói gì"; "hổng", "hông" → "không"
-  - tiểu từ cuối câu: "nha" → "nhé", "ha" → "nhỉ", "á", "nè" → "đấy", "đây", hoặc bỏ
-- **Không đổi** hàng loạt những từ hai miền đều dùng hoặc đổi nghĩa khi thay: "kêu" nghĩa là phát ra tiếng ("chuông kêu"), "bệnh" trong "bệnh viện", "coi" trong "coi chừng" nếu câu vẫn tự nhiên.
+  - "vô" → "vào"; "rớt" (vật) → "rơi", "rớt" (thi) → "trượt"; "lượm" → "nhặt"; "quăng" → "ném" hoặc "vứt" tùy nghĩa; "té" → "ngã"
+  - "ba" (cha) → "bố", "má" → "mẹ", "chén" (cơm) → "bát", "ly" → "cốc", "muỗng" → "thìa", "nón" (mũ đội) → "mũ", "mền" → "chăn", "trái" → "quả"
+  - "cúp điện" → "mất điện", "thì ra" → "hoá ra", "bệnh" (ốm vặt) → "ốm", "chích" → "tiêm"
+  - "coi" → "xem"; "kêu" (gọi, bảo) → "bảo", "gọi"; "nói" khi thuật lời cho ai → "bảo"; "giỡn" → "đùa", "trêu"; "thiệt" → "thật"
+  - "kiếm" → "tìm", "xài" → "dùng", "la" (mắng) → "mắng", "giùm", "dùm" → "hộ", "lẹ" → "nhanh", "mắc cười" → "buồn cười", "mắc" (giá) → "đắt"
+  - "tụi" → "bọn", "ổng", "bả" → "ông ấy", "bà ấy"; "hẻm" → "ngõ", "lầu" → "tầng", "bịch", "bọc" → "túi"
+  - "ngộ" (lạ) → "lạ"; "im ru" → "im bặt", "chả nói gì"; "hổng", "hông" → "không"
+  - loại từ "cây" cho dụng cụ, đồ vật dài → "cái" ("cái cờ lê", "cái cột", "cái kéo"); "xách" đồ không có quai → "cầm", "mang"
+  - "vậy" → "thế", "đó" → "ấy", "đấy" ở chỗ nói miệng; "nhắn tôi", "gọi tôi" → "nhắn cho tôi", "gọi cho tôi"
+  - tiểu từ: "nha" → "nhé" hoặc "nhá" (dùng thưa, tránh giọng MC), "ha" → "nhỉ", "á" giữa câu → "ấy" hoặc bỏ, "nè" → "này"
+- **Không đổi** hàng loạt những từ hai miền đều dùng hoặc đổi nghĩa khi thay: "kêu" nghĩa là phát ra tiếng, "bệnh" trong "bệnh viện", "bệnh tim", "chén trà", "nón lá", "rớt mạng", "tới" và "chẳng" (người Bắc vẫn dùng), "coi chừng". Giữ "lèo nhèo" vì đó là tên kênh và tật của Xôi.
 - Câu dựng đà, câu chốt lặp ý, bài học.
 
 ## Ghi chú từ
