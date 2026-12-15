@@ -1,6 +1,6 @@
 ---
 name: xoi-kich-ban
-description: Viết, sửa hoặc chấm kịch bản một tập "Xôi Lèo Nhèo" (series TikTok tiếng Việt "Nội quy tầng 13", người kể Xôi 15 tuổi giọng Nam) theo quy trình thắng cả ba truyện với cả hai giám khảo ở vòng thử mù cuối. Dùng khi người dùng nhờ viết, sửa hay chấm kịch bản tập mới, một điều nội quy, câu hỏi cuối, hoặc nói "viết tập 10", "kịch bản Xôi", "điều số ...".
+description: Viết, sửa hoặc chấm kịch bản một tập "Xôi Lèo Nhèo" (series TikTok tiếng Việt "Nội quy tầng 13", người kể Xôi 15 tuổi giọng Bắc) theo quy trình thắng cả ba truyện với cả hai giám khảo ở vòng thử mù cuối. Dùng khi người dùng nhờ viết, sửa hay chấm kịch bản tập mới, một điều nội quy, câu hỏi cuối, hoặc nói "viết tập 10", "kịch bản Xôi", "điều số ...".
 ---
 
 # Kịch bản Xôi Lèo Nhèo
@@ -43,13 +43,13 @@ Lập bảng manh mối nháp của tập theo [sổ manh mối](references/so-m
 
 ## 3. Viết nháp
 
-- Độ dài đặt theo giây, không theo số chữ: lời đọc khoảng 2:00 đến 2:30, cả tập (đoạn nhá, thẻ kết) dưới 2:45; tập ra mắt và các tập đầu kênh nghiêng về đầu ngắn. Ngân sách chữ = số giây lời đọc × tốc độ đo được của giọng đang khoá × 0,82 đến 0,88 (trừ khoảng lặng và tiếng động). Giọng Xôi đo được 3,0 đến 3,6 tiếng/giây, kể cả khi đọc theo cụm; mốc thật: tập 9 bản v12, 462 tiếng, dài 2:22. Vì vậy hiện khoảng 420 đến 490 tiếng, tính cả câu hỏi cuối. Đổi giọng hay cài đặt thì đo lại. Đếm theo lời đọc thật: số viết bằng chữ như ghi chú đọc ("1203" là bốn tiếng "mười hai lẻ ba"). Vượt ngân sách thì cắt phần diễn giải đầu tập trước, không cắt manh mối hay câu cài, rồi mới sang bước 4 và bước 7. Chốt độ dài sau khi đọc thử bằng giọng thật. Không tăng tốc giọng đã khoá để chữa dài.
+- Độ dài đặt theo giây, không theo số chữ: lời đọc khoảng 2:00 đến 2:30, cả tập (đoạn nhá, thẻ kết) dưới 2:45; tập ra mắt và các tập đầu kênh nghiêng về đầu ngắn. Ngân sách chữ = số giây lời đọc × tốc độ đo được của giọng đang khoá × 0,82 đến 0,88 (trừ khoảng lặng và tiếng động). Giọng Nam cũ của Xôi đo được 3,0 đến 3,6 tiếng/giây (tập 9 bản v12: 462 tiếng, dài 2:22), tức khoảng 420 đến 490 tiếng. Từ 15/12 Xôi đổi sang giọng Bắc: đo tốc độ giọng mới rồi tính lại; chưa đo thì tạm dùng 420 đến 490, tính cả câu hỏi cuối. Đổi giọng hay cài đặt thì đo lại. Đếm theo lời đọc thật: số viết bằng chữ như ghi chú đọc ("1203" là bốn tiếng "mười hai linh ba"). Vượt ngân sách thì cắt phần diễn giải đầu tập trước, không cắt manh mối hay câu cài, rồi mới sang bước 4 và bước 7. Chốt độ dài sau khi đọc thử bằng giọng thật. Không tăng tốc giọng đã khoá để chữa dài.
 - Câu trung bình 7 đến 12 tiếng, mỗi câu một hình. Đổi độ dài theo cảm xúc: đoạn căng câu ngắn dồn, đoạn kết câu mềm và dài hơn, để giọng AI không đọc đều đều.
-- Phần kể xưng "tôi", thoại xưng theo vai. Giọng Nam nhẹ tay như thẻ giọng trong hồ sơ.
+- Phần kể xưng "tôi", thoại xưng theo vai. Giọng Bắc tự nhiên của thiếu niên Hà Nội, nhẹ tay như thẻ giọng trong hồ sơ.
 - Mỗi nhân vật phải nhận ra được chỉ qua câu thoại.
 - Viết cho giọng AI đọc: mốc giờ viết bằng chữ ("11 giờ 41"), không ngoặc đơn hay gạch ngang dài trong lời đọc, không để giọng AI đọc tiếng tượng thanh ("keng", "rầm"): ghi chỗ chèn tiếng động thật trong mục "Âm thanh"; cân nhắc từ mượn dễ bị đọc méo. Chữ viết hoa không làm giọng AI nhấn, muốn nhấn thì đổi câu. Tránh hai con số đứng sát nhau. Chuỗi tin nhắn hay thoại nối liền thì ghi chỗ nghỉ hoặc tiếng "ting" để người nghe tách được.
 - Mọi vật hay chi tiết dùng ở cao trào hoặc lời giải (đèn pin, vết bẩn, cách nhân vật biết chuyện) phải xuất hiện trên hình hoặc lời trước lúc dùng, ghi vào bảng manh mối.
-- Cuối kịch bản ghi mục "Chữ trên màn hình": (1) giây đầu, 5 đến 8 chữ nêu cú phá luật; (2) khung cuối hiện lại câu hỏi cuối; (3) "Truyện hư cấu." nhỏ ở góc. Thêm mục "Ghi chú đọc": cách đọc số nhà và số dễ đọc sai (giọng Nam dùng "lẻ", không "linh"), từ mượn, chỗ nghỉ ở cao trào. Số lặp nhiều lần thì thay thẳng bằng chữ trong bản đưa vào giọng AI.
+- Cuối kịch bản ghi mục "Chữ trên màn hình": (1) giây đầu, 5 đến 8 chữ nêu cú phá luật; (2) khung cuối hiện lại câu hỏi cuối; (3) "Truyện hư cấu." nhỏ ở góc. Thêm mục "Ghi chú đọc": cách đọc số nhà và số dễ đọc sai (giọng Bắc dùng "linh": "mười hai linh ba"), từ mượn, chỗ nghỉ ở cao trào. Số lặp nhiều lần thì thay thẳng bằng chữ trong bản đưa vào giọng AI.
 - Mẫu một bản đã thắng: [ví dụ điều số 10](references/vi-du-dieu-10.md).
 
 ## 4. Review 4 mục (ChatGPT)
@@ -75,7 +75,7 @@ Ví dụ đã thắng: "Hồi nhỏ, ông bà bạn hay ru bạn bằng câu gì
 Gửi cùng một bản cho từng bên, mỗi bên một phiên mới, không kèm nhận xét của bên kia:
 
 - **ChatGPT:** logic và lỗ hổng, twist có công bằng không, Xôi có tự giải bằng hành động của mình không, thoại phân biệt được không.
-- **Gemini:** hook 3 giây đầu cho TikTok Việt, câu nào khiến người xem lướt đi, độ tự nhiên khi giọng AI đọc (văn dịch, sách vở, từ Bắc, ép phương ngữ, câu vụn), cảm xúc ở kết, sức kéo bình luận của câu hỏi cuối.
+- **Gemini:** hook 3 giây đầu cho TikTok Việt, câu nào khiến người xem lướt đi, độ tự nhiên khi giọng AI Bắc đọc (văn dịch, sách vở, từ miền Nam lọt vào, ép phương ngữ, câu vụn), cảm xúc ở kết, sức kéo bình luận của câu hỏi cuối.
 
 Thiếu phiên nào thì tự soát tiêu chí đó và ghi rõ. Gộp ý: chỗ đồng ý, chỗ bất đồng, chỗ bác bỏ kèm lý do. Sửa diễn biến, dữ kiện, lời hứa, lời giải hay ngoại lệ thì chạy lại các mục liên quan của bước 4. Chỉ sửa lời đọc thì đối chiếu dữ kiện như bước 5. Kiểm câu hỏi cuối sau lần sửa cuối cùng. Báo người dùng AI nào đã soát phần nào.
 

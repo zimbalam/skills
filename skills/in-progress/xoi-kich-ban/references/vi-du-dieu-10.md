@@ -2,7 +2,7 @@
 
 Chạy đủ các bước 1 đến 6. Gemini 43/50, ChatGPT 33/40, cả hai chọn đăng bản này trong 4 bản cùng truyện.
 
-Ghi chú: bản này được chấm trước khi skill đổi "đồ xôi" thành "nấu xôi" trong lời Xôi. Giữ nguyên văn để làm mốc.
+Ghi chú: bản này viết khi Xôi còn giọng Nam ("68 ký", "vô", "nha"). Từ 15/12 Xôi đổi sang giọng Bắc, nên chỉ học khung, nhịp và cách cài manh mối; từ ngữ thì theo [luật sửa giọng](luat-sua-giong.md). Giữ nguyên văn để làm mốc.
 
 ```text
 Tối thứ Ba, 11 giờ 41 phút, tôi kề miệng sát cái loa trong thang máy và phá điều số 10 trước 13 tầng. 6 phút sau, cửa thang mở ra ở tầng 7.

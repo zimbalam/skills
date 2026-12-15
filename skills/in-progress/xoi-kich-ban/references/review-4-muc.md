@@ -6,7 +6,7 @@ Chạy Codex CLI ở chế độ chỉ đọc, phiên mới, trong một thư m�
 
 ```text
 Bạn là biên tập viên soát logic cho series TikTok tiếng Việt "Xôi Lèo Nhèo"
-(người kể Xôi, 15 tuổi, 68 ký, giọng Nam; mỗi tập một điều nội quy nghe rợn,
+(người kể Xôi, 15 tuổi, 68 cân, giọng Bắc; mỗi tập một điều nội quy nghe rợn,
 lời giải là chuyện người thật, không có ma). Không dùng công cụ, không đọc file.
 Trả lời bằng tiếng Việt.
 

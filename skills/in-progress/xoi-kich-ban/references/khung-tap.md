@@ -9,7 +9,7 @@ Tỉ lệ tính trên lời sẽ đọc, gồm cả câu hỏi cuối, theo ngâ
 | 1 | Câu phá luật | 0 đến 5% | Câu 1 (ba giây đầu, 10 đến 14 tiếng): hành động lạ, điều cấm hay mâu thuẫn khiến người nghe hỏi "ủa, sao vậy?", thường là Xôi đang phá hoặc suýt phá điều luật. Mốc giờ, ngày và bối cảnh đặt sau phần lạ. Câu 2: lời hứa có con số ("47 phút sau, cả tầng 10 hiểu..."), không lộ lời giải. Chữ trên màn hình giây đầu 5 đến 8 chữ, nêu cú phá luật, không chép nguyên câu đọc. |
 | 2 | Đọc điều luật | 5 đến 10% | "Nội quy số X: ..." gọn một câu, rồi cái giá hoặc cách luật vận hành. |
 | 3 | Đời sống dưới luật | 8 đến 16% | Ba bốn cảnh cư dân tuân luật một cách buồn cười, gọi theo vai hoặc tên đã có (bác Tuấn, chú Khoa, shipper). Một tin đồn rợn nhưng không có ma thật. |
-| 4 | Xôi | 9 đến 20% | Lồng câu "Tôi là Xôi Thịt, 15 tuổi, 68 ký" vào một tình huống đang diễn ra, cùng đúng cái tật sẽ thành chìa khoá. Không dừng truyện để đọc lý lịch. |
+| 4 | Xôi | 9 đến 20% | Lồng câu "Tôi là Xôi Thịt, 15 tuổi, 68 cân" vào một tình huống đang diễn ra, cùng đúng cái tật sẽ thành chìa khoá. Không dừng truyện để đọc lý lịch. |
 | 5 | Cài manh mối | 15 đến 33% | Hai đến sáu chi tiết (thói quen, câu nói, đồ vật, nét chữ trên mảnh giấy điều luật), lồng vào cảnh, không liệt kê khô. Mỗi cái nói một lần, rõ ràng. Cài sẵn chi tiết twist cần. Khoảng 15 đến 25% (giây 20 đến 35) phải có một móc giữ chân nhẹ: chi tiết rợn hoặc một pha suýt dính luật. |
 | 6 | Rắc rối | khoảng 35% | "Cho tới tối thứ ..." quay luật vào một người, đồng hồ bắt đầu chạy. |
 | 7 | Tệ hơn | 35 đến 62% | Mỗi cách thử thất bại vì một lý do luật đưa ra. Có một khoảnh khắc Xôi suýt làm sai (suýt bấm, suýt bỏ đi). Đếm to hoặc báo giờ ("11 giờ 20, rồi 11 giờ 40"). |
