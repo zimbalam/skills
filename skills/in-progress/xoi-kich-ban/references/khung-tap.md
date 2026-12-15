@@ -2,7 +2,7 @@
 
 Mở đầu bằng cảnh phá luật, mốc giờ và lời hứa. Nửa sau theo nhịp đo của dạng truyện "Ở thị trấn này". Khung ghép thắng ở điểm hook và là một thành phần của quy trình thắng vòng thử mù cuối.
 
-Tỉ lệ tính trên lời sẽ đọc, gồm cả câu hỏi cuối, theo ngân sách chữ ở bước 3 của SKILL.md (hiện khoảng 420 đến 490 tiếng). Đếm số và chữ viết tắt theo cách đọc thành tiếng, bỏ chữ chỉ hiện trên màn hình. Các mốc là vùng đặt nhịp, có thể chồng nhau. Kiểm riêng ba giây đầu theo tốc độ đọc thật của giọng đã khoá.
+Tỉ lệ tính trên lời sẽ đọc, gồm cả câu hỏi cuối, theo ngân sách chữ ở bước 3 của SKILL.md (hiện khoảng 430 đến 520 tiếng). Đếm số và chữ viết tắt theo cách đọc thành tiếng, bỏ chữ chỉ hiện trên màn hình. Các mốc là vùng đặt nhịp, có thể chồng nhau. Kiểm riêng ba giây đầu theo tốc độ đọc thật của giọng đã khoá.
 
 | # | Nhịp | Vị trí | Việc phải làm |
 |---|---|---|---|

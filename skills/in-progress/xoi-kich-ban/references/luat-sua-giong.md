@@ -38,5 +38,6 @@ Dùng viet-nhu-nguoi ở chế độ sửa bản nháp, chỉ kèm các luật c
 ## Ghi chú từ
 
 - "Đồ xôi" (hấp xôi bằng chõ) là cách nói tự nhiên ở miền Bắc, dùng được trong lời Xôi. Đừng sửa thành "đổ xôi".
+- Từ giọng AI hay đọc sai thì đổi cách nói, giữ nghĩa: tập 9, giọng bà Hằng đọc "vạch" thành "vặt" ở 13/14 bản thu, nên câu thoại đổi sang "mốc đỏ". Kiểm phiên âm từng câu có từ khoá manh mối.
 - Số nhà giọng Bắc đọc "linh": "1203" là "mười hai linh ba".
 - Giữ các con số đã ghi trong hồ sơ series.
