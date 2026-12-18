@@ -24,7 +24,7 @@ Mỗi AI một việc khác nhau. Phiên Gemini nào không tự mô tả đư�
 
 - File khoá của tập (mọi điều người dùng đã chốt) và sổ tệp duyệt của tập.
 - File giọng đã chốt của series, nếu có: vai nào đã có giọng thì dùng đúng dòng đó, không thử lại.
-- Bảng model giọng của dự án (model nào nhận thẻ gì, có tiếng Việt không). Bảng cũ hơn một tháng hoặc công cụ có model mới thì đọc lại tài liệu chính thức trước khi thử. Người dùng: "nghiên cứu kỹ tài liệu về các model nữa".
+- [Đặc tính từng model giọng](references/dac-tinh-model.md): model nào giàu cảm xúc, nhận thẻ gì, có ô tốc độ không, đọc tiếng Việt ra sao, và mỗi điều đó đã đo hay mới đọc tài liệu. Chọn model cho vai mới hoặc cho một câu cần cảm xúc thì bắt đầu từ bảng "Chọn nhanh theo việc" trong đó. Tài liệu cũ hơn một tháng hoặc công cụ có model mới thì đọc lại tài liệu chính thức và sửa file đó trước khi thử. Người dùng: "nghiên cứu kỹ tài liệu về các model nữa".
 - Bản lời thu, làm theo file "bản lời thu" của skill `xoi-kich-ban`. So sha256 của kịch bản với sổ trước khi dùng.
 
 ## 1. Giọng của ai
@@ -77,6 +77,7 @@ Tin gửi người dùng nói rõ: cái gì máy đã kiểm, cái gì AI đã n
 
 - Chép nguyên văn lời duyệt, giờ và mã tệp vào sổ, file khoá và file giọng đã chốt của series (vai, công cụ, model, thông số, mã giọng, mã tệp mẫu).
 - Trả cho khâu kịch bản: tổng số tiếng, tổng số giây, tốc độ trên cả bài.
+- Ghi điều vừa học được về từng model và từng giọng vào [đặc tính từng model giọng](references/dac-tinh-model.md), kèm nhãn độ tin, ngay trong lượt làm việc đó. Người dùng: "lúc có thêm nhân vật, thoại ở hành tinh khác lựa chọn voice cảm xúc sẽ dễ hơn."
 - Bàn giao: mã thu, mã ghép, nhật ký từng lượt, kết quả thô của Gemini và lưới thử đóng thành zip đưa lên kho dự án; tệp trên máy thu không tính là đã bàn giao.
 
 ## Không bao giờ
