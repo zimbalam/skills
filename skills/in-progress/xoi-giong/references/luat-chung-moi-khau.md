@@ -43,7 +43,7 @@ Mỗi dòng sổ có:
 Khâu nào cũng có danh sách phép kiểm của chính nó và chạy hết trên ĐÚNG tệp sẽ gửi. Không gửi bản thô để người dùng lọc lỗi thay.
 
 - Tin gửi người dùng nói rõ ba thứ: cái gì máy đã kiểm, cái gì AI đã xem hoặc nghe, cái gì chưa ai kiểm.
-- Mô tả một tệp chỉ sau khi đã kiểm đúng tệp đó. Không mô tả theo nhật ký làm ra nó.
+- Mô tả một tệp chỉ sau khi đã kiểm đúng tệp đó. Nó được làm bằng gì thì đọc từ dòng nhật ký có đúng dấu vân tay của nó; trong nó có gì (nghe ra gì, thấy gì) thì chỉ lấy từ phép kiểm trên chính tệp, không suy từ nhật ký.
 - Mỗi lần gửi kèm bảng đối chiếu với mục A của file khoá: từng dòng liên quan, làm đúng hay khác, khác thì vì sao.
 - Chỉ nói điều đã kiểm. Điều chưa kiểm ghi "chưa kiểm".
 
