@@ -20,8 +20,8 @@ Không chép một dòng TÀI LIỆU thành lời khẳng định khi nói với
 | Một câu cần cảm xúc mạnh (giận, sợ, mừng, ngạc nhiên, mỉa) mà giọng nhân bản đọc phẳng | Trước hết đổi dấu câu và cách ngắt của câu đó trên cùng model. Chưa được thì thử eleven_v4 với thẻ diễn, làm phương án cho người dùng nghe cạnh bản mốc | Dấu câu là thứ đổi cách diễn rõ nhất trên MiniMax; v4 là model có thẻ diễn | ĐÃ ĐO (dấu câu); TÀI LIỆU (v4) |
 | Vai mới chưa có giọng, cần diễn nhiều | eleven_v4, giọng thư viện hoặc Voice Design, hai mức Stability | Giàu cảm xúc nhất, có thẻ diễn, có tiếng Việt | TÀI LIỆU; MỘT MẪU, TỆP ĐÃ NÉN |
 | Vai người lớn tuổi, nói chậm | Giọng nhân bản trên MiniMax, hạ tốc độ | MiniMax có ô tốc độ; v4 không có | TAI NGƯỜI DÙNG (bố ở 0,80) |
-| Tiếng nhiều người hô cùng lúc | Chồng nhiều lớp eleven_v4, thêm một lớp giọng trẻ con Vbee | Bản người dùng chọn ở tập 1: 12 lớp v4 cộng Vbee Ngân Hà | TAI NGƯỜI DÙNG |
-| Giọng trẻ con | Giọng nhân bản của người dùng trước; Vbee là nguồn giọng trẻ con có sẵn | Cu Tí tập 1 là giọng nhân bản chiendo | TAI NGƯỜI DÙNG |
+| Tiếng nhiều người hô cùng lúc | Chồng nhiều lớp eleven_v4, thêm một lớp giọng Vbee | Bản người dùng chọn ở tập 1: 12 lớp v4 cộng Vbee Ngân Hà | TAI NGƯỜI DÙNG |
+| Giọng trẻ con | Giọng nhân bản của người dùng trước; Vbee có giọng trẻ con sẵn (Việt Bách) | Cu Tí tập 1 là giọng nhân bản chiendo. Việt Bách: người dùng nói gần giống trẻ con nhất nhưng "nói như bị bệnh ngắn lưỡi" | TAI NGƯỜI DÙNG |
 | Tiếng cười, thở dài, tiếng đệm | Thử riêng từng tiếng trên một câu mẫu, không cho vào lượt mốc | Trên giọng nhân bản MiniMax 2.8 HD, "(chuckle)" chỉ ra 0,7 giây im lặng | ĐÃ ĐO |
 
 Một model mới hơn không tự động hơn. Ở tập 1, cùng là eleven_v4, một giọng thư viện nghe tốt hơn bản v3 của nó, một giọng khác lại bị chê hụt hơi (MỘT MẪU, TỆP ĐÃ NÉN). Thử từng giọng trên từng model.
@@ -75,7 +75,7 @@ Một model mới hơn không tự động hơn. Ở tập 1, cùng là eleven_v
 - Không nhận tiếng đệm. TÀI LIỆU. Trên Vibi, thanh tốc độ của Speech 02 HD kẹt ở 0,89, không hạ được xuống 0,80. ĐÃ ĐO. Một câu của cu Tí bị máy chép sai chữ trên 02 HD. ĐÃ ĐO (một câu)
 
 ## Vbee
-- Không thẻ, không ô cảm xúc: chỉnh bằng dấu câu, tốc độ, cách ngắt. Có giọng trẻ con (đã dùng làm một lớp trong tiếng cả sân hô). ĐÃ ĐO
+- Không thẻ, không ô cảm xúc: chỉnh bằng dấu câu, tốc độ, cách ngắt. Giọng Ngân Hà là một lớp trong tiếng cả sân hô của tập 1. Giọng trẻ con Việt Bách (Vbee 5.0) bị người dùng chê đọc ngọng. TAI NGƯỜI DÙNG
 - Tài liệu model của Vbee: CHƯA ĐỌC LẠI. Đọc trước khi chọn Vbee cho một vai có lời diễn.
 
 ## Cập nhật file này
