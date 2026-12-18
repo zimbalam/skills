@@ -22,7 +22,7 @@ Nằm trong `giong/x1_5/X1_5_tho.zip` của tập 1. Giải nén ra thư mục r
 | `kiem_tap.py` | Kiểm từng lần tạo: chép lời so chữ, quãng lặng, đỉnh |
 | `ghep_tap.py` | Đọc kế hoạch ghép (`ke_hoach.json`), cắt lặng, nhân hệ số, ghép, xuất, in bảng thời điểm |
 | `gem_tap.py`, `gem_luoi.py` | Gọi Gemini chép mù và so cặp |
-| `casan_model.py` (gói vòng 4) | Dựng tiếng đám đông nhiều lớp |
+| `casan_model.py` (trong `giong/v4_nghe_mu/X1_v4_tho.zip`) | Dựng tiếng đám đông nhiều lớp |
 
 Mã so chữ và đếm tiếng: `scripts/kiem_loi.py` của skill `xoi-kich-ban`. Bản lời thu làm theo `references/ban-loi-thu.md` của skill đó (`skills/in-progress/xoi-kich-ban/`).
 
