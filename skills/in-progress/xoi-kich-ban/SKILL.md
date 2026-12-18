@@ -95,12 +95,14 @@ Lập sổ manh mối nháp của tập theo [sổ manh mối](references/so-man
 
 ## 5. Viết nháp
 
-**Độ dài** đặt theo giây, không theo số chữ: cả tập (kể cả thẻ kết) phải dưới 3:00, là giới hạn của YouTube Shorts; vượt là rơi khỏi luồng Shorts. Nhắm 2:20 đến 2:50 và coi 2:55 đo trên bản dựng thật là trần cứng, để còn chỗ cho khoảng lặng, tiếng động và thẻ kết. Người dùng (18/12/2026): "2:50 chả sao cả", và số đo các kênh cùng thể loại cũng dài 132 đến 175 giây. Tính lại tổng giây sau bước 7, sau lượt chỉnh nhỏ, và sau khi có giọng thật. Ngân sách chữ = số giây lời đọc × tốc độ đo được của giọng đang dùng × 0,82 đến 0,88 (trừ khoảng lặng và tiếng động). Giọng các vai được chọn lại sau mỗi lần đổi thế giới truyện, nên đo lại tốc độ trên giọng đã chọn rồi mới chốt số tiếng; mốc cũ của giọng Minh Khôi là 3,98 tiếng mỗi giây. Đếm theo lời đọc thật, số đổi thành chữ. Không tăng tốc giọng để chữa dài, và không viết dày chữ hơn để đuổi theo tốc độ đọc của kênh khác: thứ cần giữ là mật độ sự kiện, cứ khoảng 10 giây có một việc mới, một tiếng cười hoặc một hình mới. Vượt ngân sách thì cắt câu giải thích trước; không cắt manh mối, câu cài hay miếng hài.
+**Độ dài** đặt theo giây, không theo số chữ: cả tập (kể cả thẻ kết) phải dưới 3:00, là giới hạn của YouTube Shorts; vượt là rơi khỏi luồng Shorts. Nhắm 2:20 đến 2:50 và coi 2:55 đo trên bản dựng thật là trần cứng, để còn chỗ cho khoảng lặng, tiếng động và thẻ kết. Người dùng (18/12/2026): "2:50 chả sao cả", và số đo các kênh cùng thể loại cũng dài 132 đến 175 giây. Tính lại tổng giây sau bước 7, sau lượt chỉnh nhỏ, và sau khi có giọng thật. Ngân sách chữ = số giây lời đọc × tốc độ đo được của giọng đang dùng × 0,82 đến 0,88 (trừ khoảng lặng và tiếng động). Giọng các vai được chọn lại sau mỗi lần đổi thế giới truyện, nên đo lại tốc độ trên giọng đã chọn rồi mới chốt số tiếng; mốc cũ của giọng Minh Khôi là 3,98 tiếng mỗi giây. Số đo thật của tập Một Cái Tivi với dàn giọng người dùng chọn (18/12/2026): 575 tiếng lời đọc ra 155,8 giây lời dẫn đã ghép, kể cả khoảng nghỉ giữa các cảnh, tức 3,69 tiếng mỗi giây trên cả bài, chưa có nhạc hiệu và thẻ kết. Đếm theo lời đọc thật, số đổi thành chữ. Không tăng tốc giọng để chữa dài, và không viết dày chữ hơn để đuổi theo tốc độ đọc của kênh khác: thứ cần giữ là mật độ sự kiện, cứ khoảng 10 giây có một việc mới, một tiếng cười hoặc một hình mới. Vượt ngân sách thì cắt câu giải thích trước; không cắt manh mối, câu cài hay miếng hài.
 
 **Câu chữ**
 
 - Câu trung bình 7 đến 12 tiếng, mỗi câu một hình. Đoạn căng câu ngắn dồn, đoạn kết câu mềm và dài hơn, để giọng AI không đọc đều đều.
+- Dấu câu là chỉ dẫn cho giọng máy: máy nhìn dấu câu để biết chỗ ngừng, câu dài không dấu thì máy đọc một hơi (người dùng, 18/12/2026: "nếu câu dài thì AI sẽ đọc một hơi dài như đọc rap"; "câu ngắn thì AI nhấn nhá dễ hơn"). Trong lời đọc không để đoạn nào quá 12 tiếng mà không có dấu chấm hay dấu phẩy. Đếm bằng mã trước khi trình, không ước bằng mắt.
 - Phần kể xưng "tôi", thoại xưng theo vai. Mỗi nhân vật phải nhận ra được chỉ qua câu thoại.
+- Mỗi câu lời ghi rõ ai nói: Xôi kể, hay một nhân vật nói bằng giọng của mình. Câu dạng "Bố gật gù: vậy là còn ổn." phải quyết ngay trong kịch bản: Xôi kể trọn câu, hay Xôi kể "Bố gật gù:" rồi giọng bố nói phần sau. Nhân vật nào có câu nói bằng giọng riêng thì ghi vào danh sách vai cần chọn giọng ở cuối kịch bản. Tập Một Cái Tivi bỏ sót việc này, tới lúc thu mới quyết; người dùng duyệt bản giọng bố nói câu khép.
 - Xôi kể bằng giọng hoạt bát, tinh nghịch, và lèo nhèo: hỏi tới cùng, bị gạt đi vẫn hỏi tiếp. Cậu là đứa đi hết hành tinh này tới hành tinh khác vì tò mò, không phải người dẫn chuyện hiền lành.
 - Tên nhân vật dễ đọc, quen tai với làng quê miền Bắc (bà Thơm, anh Lâm, cu Tí). Tên nào giọng máy dễ đọc trệch hoặc người nghe phải hỏi lại thì đổi.
 - Câu nào người đọc phải hỏi lại "ý là sao" thì viết lại cho rõ, không để người xem tự đoán nghĩa.
@@ -112,7 +114,8 @@ Lập sổ manh mối nháp của tập theo [sổ manh mối](references/so-man
 - Chi tiết nào cũng phải có việc: làm cười hoặc dựng không gian ngay tại cảnh, là manh mối được trả trong tập, hoặc là mầm tập sau đã ghi trong bảng mạch mùa. Không có việc thì cắt.
 - Phần mở không báo trước nguồn gốc bí ẩn và không hỏi trỏ thẳng vào lời giải.
 - Mọi vật dùng ở cao trào hoặc lời giải, và mọi mắt xích thiết yếu, phải xuất hiện trên hình hoặc lời trước lúc dùng.
-- Người viết dòng cuối (mẹ) và mọi người ở nhà được nhắc tên phải có lý do xuất hiện đã cài (cái ổn áp bố sửa là lý do Xôi tới hành tinh).
+- Mọi người ở nhà được nhắc tên, và người nói câu khép tập, phải có lý do xuất hiện đã cài (cái ổn áp bố sửa là lý do Xôi tới hành tinh, nên bố là người nói câu khép).
+- Một vật được kể ra rồi về sau có vật khác làm thay việc của nó thì phải có một câu hoặc một dòng [HÌNH] cho thấy lúc đổi. Tập Một Cái Tivi kể trẻ con đặt gạch xí chỗ từ chiều, rồi tối cả sân ngồi ghế; người dùng hỏi ngay "đặt gạch để xí chỗ, xong đoạn mọi người sẽ ngồi ghế à?". Kịch bản chỉ có nửa câu trả lời ("Rồi người lớn đến, gạt hết gạch đi.") và không nói ghế từ đâu ra. Thiếu thì bù bằng lời hoặc bằng hình: ở tập này bù bằng hình, cảnh rộng có vài viên gạch bị đẩy ra mép và vài đứa trẻ còn ngồi trên gạch.
 - Được nhắc tên nhân vật truyện cổ hay bộ phim cả thế hệ cùng xem để gợi ký ức ("thầy trò Đường Tăng"), với giới hạn: chỉ nhắc tên trong lời; hình trên màn chỉ là bóng dáng chung, không vẽ giống diễn viên, không dùng hình hay nhạc của bộ phim. Không nêu tên đài, tên hãng, tên người dẫn chương trình thật.
 
 **Cài cắm** (người dùng, 18/12/2026: "kịch bản nên cài cắm những miếng hài vào cho đỡ chán và những phép ẩn dụ, nhiều nghĩa nhưng dễ hiểu người nghe có thể đoán được")
@@ -127,7 +130,9 @@ Một miếng cài gượng thì bỏ: nếu câu trả phải bẻ văn mới c
 
 **Dòng [HÌNH] và [SFX]** đặt ở ít nhất 4 chỗ: giây 0 đến 3 (hình động và một âm đặc trưng của ký ức); mỗi cảnh hài (một khung hình cụ thể); ít nhất một manh mối chỉ có trên hình ở nửa đầu, lời không đọc; nhịp lật (đổi nhịp âm thanh hoặc góc hình rõ). Ngoài bốn chỗ bắt buộc đó, mỗi đoạn lời nên có một dòng [HÌNH], viết theo đúng thứ tự lời đọc. Dòng [HÌNH] chỉ tả điều người xem sẽ thấy; không thêm lời diễn giải mà hình không cho thấy: bản 3 của tập Một Cái Tivi bị đoán trúng ở cả ba phiên vì một dòng tả màn hình nhiễu "như có ai đang dò". Ghi chú cho người dựng thì để trong ngoặc và đánh dấu là hậu trường.
 
-**Cuối kịch bản** ghi "Chữ trên màn hình" (giây đầu 5 đến 8 chữ nêu cú phá lệ, nhãn "Tập N · Hành tinh ...", "Truyện hư cấu." ở góc, câu hỏi cuối), "Ghi chú đọc" (số dễ đọc sai, từ mượn, chỗ nghỉ ở cao trào) và "Đạo cụ" (đồ vật thời xưa chạy thế nào ngoài đời, để khâu vẽ không vẽ sai).
+**Cuối kịch bản** ghi "Chữ trên màn hình" (giây đầu 5 đến 8 chữ nêu cú phá lệ, nhãn "Tập N · Hành tinh ...", "Truyện hư cấu." ở góc, câu hỏi cuối), "Ghi chú đọc" (số dễ đọc sai, từ mượn, chỗ nghỉ ở cao trào), "Vai và giọng" (từng vai có câu nói bằng giọng riêng, kể cả vai chỉ có một câu và tiếng đám đông) và "Đạo cụ" (đồ vật thời xưa chạy thế nào ngoài đời, để khâu vẽ không vẽ sai).
+
+Sau khi kịch bản được duyệt, khâu giọng nhận một **bản lời thu** làm theo [bản lời thu](references/ban-loi-thu.md): chữ giữ nguyên, chỉ dấu câu được khác.
 
 Mẫu: [tập Một Cái Tivi kèm chú thích](references/vi-du-mot-cai-tivi.md).
 
@@ -172,11 +177,14 @@ Kết luận theo ngưỡng trong file phép thử.
 
 Kịch bản, file đáp án, ghi chú tra ký ức (phần nào có nguồn, phần nào hư cấu), kết quả phép thử (phiên nào đoán gì, dựa vào câu nào), lỗi đã sửa, lỗi bỏ qua kèm lý do, trạng thái ở bước 9, AI nào làm phần nào. Kèm một dòng trả lời thẳng: bản này đã được hai bên soát chốt hay chưa. Những việc skill yêu cầu mà chưa làm (soát giọng bằng công cụ, người thật nghe thử) ghi "chưa làm", không bỏ qua trong im lặng. Người dùng có tiếng nói cuối.
 
-Ý của người dùng về kịch bản là đề xuất để cân nhắc có lý do: đồng ý thì nói vì sao, không đồng ý thì nói bằng chứng. Khi ý đó sửa đúng một chỗ yếu, ghi lại thành luật ở "Nhật ký sửa skill".
+**Nhận diện bản gửi duyệt.** Mỗi bản kịch bản gửi người dùng mang một mã riêng ngay trong tên file và trong tin nhắn, và được ghi vào sổ tệp duyệt của tập trước khi gửi: mã, đường dẫn, 12 ký tự đầu của sha256, số tiếng, trạng thái ở bước 9. File đã gửi thì không sửa đè và không đổi tên; sửa gì cũng thành bản mới, mã mới. Khi người dùng nói "duyệt bản này", trả lời lại bằng mã để hai bên chắc là cùng một bản. Người dùng (18/12/2026): "bạn phải có cách nhận diện file gửi tôi duyệt một cách logic và chính xác".
+
+Ý của người dùng về kịch bản là đề xuất để cân nhắc có lý do: đồng ý thì nói vì sao, không đồng ý thì nói bằng chứng. Việc cân nhắc làm trước khi chốt. Chốt rồi thì làm đúng như đã chốt. Khi ý đó sửa đúng một chỗ yếu, ghi lại thành luật ở "Nhật ký sửa skill".
 
 ## 11. Chốt dữ kiện và học từ khán giả
 
-- Người dùng duyệt: liệt kê dữ kiện mới (hành tinh, nhân vật, số, trò đùa, manh mối treo, kiểu lời giải), chờ đồng ý rồi chép vào hồ sơ, sổ chung và bảng mạch mùa (trạng thái Nháp, Đã duyệt, Đã đăng).
+- Người dùng duyệt: chép nguyên văn lời duyệt, kèm giờ và mã bản, vào file khoá của tập (file ghi mọi điều người dùng đã chốt cho tập đó). Trong file khoá để riêng một mục cho những chỗ người viết tự quyết mà người dùng chưa chốt. Các khâu sau (giọng, hình, dựng) làm đúng từng dòng của file khoá; muốn làm khác thì hỏi người dùng trước; phương án khác chỉ nộp thêm bên cạnh và ghi rõ là phương án. Người dùng (18/12/2026): "tôi có chốt phương án bạn cũng tự làm một kiểu khác".
+- Sau đó liệt kê dữ kiện mới (hành tinh, nhân vật, số, trò đùa, manh mối treo, kiểu lời giải), chờ đồng ý rồi chép vào hồ sơ, sổ chung và bảng mạch mùa (trạng thái Nháp, Đã duyệt, Đã đăng).
 - Sau khi đăng: [vòng học khán giả](references/vong-hoc-khan-gia.md).
 
 ## Câu hỏi cuối
@@ -208,6 +216,10 @@ Tập khép lại ở nhà, nhưng không có nghi thức khép cố định: m�
 - **Tra ký ức kỹ trước khi viết, không bịa** (18/12/2026).
 - **Cài cắm miếng hài và câu nhiều nghĩa dễ đoán; trần độ dài dưới 3 phút** (18/12/2026).
 - **Chỉ chuyện cũ bị bỏ, luật làm việc và kiểm duyệt thì giữ** (18/12/2026): muốn đổi một luật thì trao đổi với người dùng trước.
+- **Dấu câu đầy đủ, câu ngắn, để giọng máy ngắt đúng** (18/12/2026, mẹo của người dùng).
+- **Mỗi file gửi duyệt có mã nhận diện; điều đã chốt thì làm đúng, ghi trong file khoá của tập** (18/12/2026).
+- **Khâu nào cũng phải chỉn chu như khâu hình** (18/12/2026): "khâu nào cũng cần sự chỉn chu chứ không phải mỗi khâu hình ảnh."
+- **Lời dẫn tập Một Cái Tivi đã duyệt** (18/12/2026), câu khép do giọng bố nói.
 
 Thay đổi quy trình ở bản 18/12 do bên kiểm duyệt đề xuất sau phản biện của ChatGPT và Gemini, đã báo người dùng, chưa được người dùng duyệt riêng từng điểm: đoán mù ba phiên Gemini cộng một phiên ChatGPT đối chứng; lượt chỉnh nhỏ và soát chốt; bảy câu kiểm cái lệ; ngưỡng nguồn của bảng A; cách khép tập bằng cuốn vở. Người dùng phản đối điểm nào thì sửa điểm đó.
 
@@ -218,5 +230,6 @@ Lịch sử (không còn dùng, giữ để khỏi lặp lại câu hỏi): tờ
 - 15/12/2026: bản đầu. Khung ghép, sổ manh mối, review logic, viet-nhu-nguoi kèm luật cấm, câu hỏi gợi ký ức (thắng 3 trên 3 truyện với cả hai giám khảo ở vòng thử mù 4). Chuyển giọng Bắc; ngân sách chữ theo tốc độ đo của giọng Minh Khôi.
 - 16/12/2026: người dùng chốt xưng "tôi". Thay chấm điểm bằng phép thử và luật dừng; thêm bước chọn lời giải, khoá đáp án, mạch mùa, thế giới miền Bắc, vòng học khán giả, ba file prompt cho ChatGPT và Gemini. Nguồn: phép đoán mù trên tập điều 9 (cả hai AI đoán trúng lời giải từ nửa đầu), phản biện của ChatGPT về quy trình và của Gemini về khán giả.
 - 18/12/2026: đổi sang thế giới hành tinh ký ức sau khi người dùng duyệt kịch bản tập Một Cái Tivi. Thêm bước tra ký ức (cả âm thanh), bảy câu kiểm cái lệ, sáu luật thế giới, tiêu chí "nhà tôi cũng thế", ba kiểu cài cắm, nét hoạt bát của Xôi, luật đặt tên. Đoán mù thành ba phiên Gemini với ngưỡng 2 trên 3 và một phiên ChatGPT đối chứng; thêm lượt chỉnh nhỏ và soát chốt bản đem trình; trần độ dài dưới 3:00; gọi thẳng agy.exe và kiểm câu trả lời có nhắc lại câu hỏi. Mẫu đổi sang tập Một Cái Tivi. Nguồn: năm lượt thử trên tập ấy (đoán mù 1/3, 3/3, 0/3, 1/3, 0/3), các lời người dùng ngày 18/12, bóc tách cơ chế của hai kênh cùng thể loại. Bản này đã qua một lượt phản biện của ChatGPT (11 lỗi chặn về quy trình) và Gemini (6 lỗi chặn về người viết và prompt); các lỗi chặn đã sửa, trừ hai chỗ không theo Gemini có ghi lý do ở phep-thu.md. Phần hình (cột chữ kích, góc máy, cỡ cảnh) sẽ ghi ở đợt sau, khi cách dựng được chốt.
+- 18/12/2026, buổi tối, sau khi thu xong lời dẫn tập Một Cái Tivi: thêm luật dấu câu cho giọng máy (không quá 12 tiếng liền không dấu), ghi người nói cho từng câu và mục "Vai và giọng", luật vật thay vật phải thấy lúc đổi, mã nhận diện cho bản gửi duyệt, file khoá của tập, số đo độ dài thật của dàn giọng mới, file bản lời thu. Sửa một dòng còn sót từ kiểu khép bằng bút đỏ của mẹ. Nguồn: các lần người dùng bắt lỗi trong ngày ở khâu giọng và khâu gửi duyệt.
 
 Nguồn ý tưởng: nhịp đo của [In This Town story skill](https://github.com/viewgum/in-this-town-story-skill) (CC BY 4.0); sổ cài và trả, chốt dữ kiện từ webnovel-writer và graphify-novel (chỉ mượn ý); sửa giọng bằng [viet-nhu-nguoi](https://github.com/anhnx000/viet-nhu-nguoi) (MIT).
