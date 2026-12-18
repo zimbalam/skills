@@ -141,11 +141,11 @@ Hết phim, cả sân quay ra cổng, đồng thanh.
 
 Cả sân: Được rồi!
 
-[HÌNH: nhà Xôi, đêm; Xôi vẽ thêm một hành tinh vào cuốn vở; bố ngồi bên bàn sửa máy, cái ổn áp còn nguyên dây quấn]
+[HÌNH: nhà Xôi, đêm; Xôi vẽ thêm một hành tinh vào cuốn vở; bố ngồi bên bàn sửa máy, tay cầm tua vít]
 
 Về nhà, tôi ghi vào vở: lối hai viên gạch là để nhìn.
 
-Bố hỏi cái ổn áp chạy tốt không. Tôi bảo con quên chưa cắm. Bố gật gù: vậy là còn ổn. Nó chưa hỏng lần nào.
+Bố hỏi cái ổn áp chạy tốt không. Tôi bảo con quên chưa cắm. Bố gật gù: vậy là còn ổn. Chưa hỏng lại lần nào.
 
 ---
 Chữ trên màn hình: giây đầu "CẢ SÂN CHỪA LỐI. TÔI NGỒI VÀO." · nhãn "Tập 1 · Hành tinh Một Cái Tivi" · góc "Truyện hư cấu." · câu hỏi cuối: "Nhà bạn ai là người xoay ăng-ten?"
