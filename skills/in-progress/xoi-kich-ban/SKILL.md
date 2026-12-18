@@ -181,7 +181,7 @@ Kịch bản, file đáp án, ghi chú tra ký ức (phần nào có nguồn, ph
 
 ## Câu hỏi cuối
 
-Tập khép lại ở nhà: Xôi ghi một dòng vào cuốn vở bản đồ hành tinh, mẹ ghi thêm một dòng bằng bút đỏ. Câu hỏi hiện bằng chữ ở 2 giây cuối, tối đa 10 chữ, và ở bình luận ghim. Được đọc thành lời sau dòng của mẹ nếu còn ngân sách, tối đa 15 tiếng.
+Tập khép lại ở nhà, nhưng không có nghi thức khép cố định: mỗi tập khép bằng thứ trả đúng sợi dây đã cài của riêng tập đó (một câu đùa được trả, một món đồ mang về, một câu của người nhà, một hình ảnh lặng). Hai tập liền nhau không khép cùng một kiểu. Người dùng quyết 18/12/2026: "không phải cần đồng nhất tập nào cũng khép như nhau", và bỏ dòng bút đỏ của mẹ. Câu hỏi hiện bằng chữ ở 2 giây cuối, tối đa 10 chữ, và ở bình luận ghim. Được đọc thành lời sau câu khép nếu còn ngân sách, tối đa 15 tiếng.
 
 - Hỏi một ký ức thật, phổ quát, nối với chi tiết đắt nhất của tập, để người xem kể chuyện nhà mình. Người xem trả lời ngay được bằng 2 đến 5 chữ: gọi tên một người, kể một câu.
 - Tránh dạng Có/Không; nếu lỡ là Có/Không thì thêm câu nhắc ("Là ai?"). Tránh câu chọn A hay B mà người xem đã biết đáp án. Không hỏi chuyện mất mát cá nhân.

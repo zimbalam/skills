@@ -15,7 +15,7 @@ Tỉ lệ tính theo số tiếng của lời đọc, theo ngân sách chữ ở
 | 9 | Vỡ lẽ | 48–60% | Xôi tìm thấy người, vật hoặc sự việc chứng minh nguyên nhân của lệ (ở tập 1 là người mà cái lệ che chở; kiểu lời giải khác thì khác). Lý do của lệ hiểu được trong tối đa 2 câu và bám đúng từng chữ của cái lệ. Phần kể chuyện cũ không quá 15 giây, và có một việc đang xảy ra cắt ngang nó (gió giật, cột trượt). Câu đùa cài ở nhịp 6 được trả ở đây. |
 | 10 | Gỡ | 60–85% | Xôi dùng tật của mình để gỡ, có cái giá cho Xôi. Ít nhất một lần làm sai trước khi làm đúng. [SFX]/[HÌNH] đổi nhịp. |
 | 11 | Hậu quả ấm hoặc buồn cười | 85–94% | Một nhịp sau lời giải, hợp với kiểu lời giải đã chọn: người thiệt được bù, hoặc hiểu lầm được gỡ; vật cài được dùng lại lần cuối, câu hai nghĩa rơi ở đây. Tả điều xảy ra, không để Xôi tự thuyết minh cảm xúc ("lúc ấy tôi mới hiểu..."). |
-| 12 | Về nhà | 94–100% | Một câu trả vật mang theo (thường là một câu đùa). Xôi ghi một dòng vào vở bản đồ; mẹ ghi thêm một dòng bằng bút đỏ. Cắt dứt khoát. |
+| 12 | Về nhà | 94–100% | Khép bằng thứ trả sợi dây đã cài của riêng tập này: câu đùa được trả, món đồ mang về, một câu của người nhà hoặc một hình ảnh lặng. Không có nghi thức cố định; hai tập liền nhau không khép cùng một kiểu. Cuốn vở bản đồ có thể xuất hiện nhưng không bắt buộc. Cắt dứt khoát. |
 
 Phần sau khi gỡ nút (từ đầu nhịp 11 đến hết tập) không quá khoảng 15% lời đọc. Không đoạn nào quá 15 giây liền chỉ giải thích (lỗi CHẶN); đoạn 10 đến 15 giây chỉ kể mà không đổi hình thì nên sửa. Đoạn vỡ lẽ ở nhịp 9 là chỗ dễ phạm nhất (bản 5 của tập Một Cái Tivi có 23 giây đứng yên ở cổng).
 

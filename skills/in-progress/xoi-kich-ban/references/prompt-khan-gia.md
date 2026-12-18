@@ -28,7 +28,7 @@ Trước tiên nhắc lại ngắn gọn chín mục bạn được hỏi. Rồi
 3. Chỗ lướt đi: những giây người xem dễ rời nhất và vì sao; đoạn nào chỉ kể mà không có chuyển biến hình ảnh: 10 đến 15 giây thì tối đa NÊN SỬA, trên 15 giây mới là CHẶN. Không có đoạn nào thì ghi "không có".
 4. Giọng: nếu có câu nghe văn dịch, sách vở, sai giọng Hà Nội, hoặc chi tiết đời sống không phải miền Bắc thì trích; không có thì ghi "không có".
 5. Cảm xúc ở cao trào và kết: nếu có câu làm mất cảm xúc thì trích; không có thì ghi "không có".
-6. Đóng tập: đoạn về nhà (dòng Xôi ghi vào vở, dòng mẹ ghi thêm) có đọng lại và khiến người xem muốn xem tập khác không; câu hỏi màn hình có trả lời được ngay bằng 2 đến 5 chữ không, và có khiến người xem muốn kể chuyện nhà mình ở bình luận không.
+6. Đóng tập: đoạn về nhà (câu khép của tập) có đọng lại và khiến người xem muốn xem tập khác không; câu hỏi màn hình có trả lời được ngay bằng 2 đến 5 chữ không, và có khiến người xem muốn kể chuyện nhà mình ở bình luận không.
 7. Cài cắm: liệt kê câu đùa được cài rồi trả, câu hai nghĩa, và chỗ chơi chữ bằng hình. Với từng chỗ: một người xem lần đầu, không dừng hình, có tự hiểu được không; chỗ nào gượng thì nói bỏ câu nào. Không đề xuất thêm miếng mới.
 8. Ký ức: đối chiếu với ghi chú tra ký ức ở trên; nếu có chi tiết về thời đó bạn thấy sai, không có trong ghi chú, hoặc chỉ đúng ở một miền thì nêu, không có thì ghi "không có" (ghi "cần Claude kiểm" nếu không chắc).
 9. Hiểu truyện: (a) vì sao có cái lệ (một câu); (b) Xôi đã làm gì khiến kết quả thay đổi (một câu).
