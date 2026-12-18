@@ -1,6 +1,6 @@
 # Khung tập
 
-Tỉ lệ tính theo số tiếng của lời đọc, theo ngân sách chữ ở bước 5 của SKILL.md. Mốc giây tính cho bản khoảng 2:40. Đếm số và chữ viết tắt theo cách đọc thành tiếng, bỏ chữ chỉ hiện trên màn hình.
+Tỉ lệ tính theo số tiếng của lời đọc, theo ngân sách chữ ở bước 5 của SKILL.md. Mốc giây tính cho bản khoảng 2:40. Số tiếng đếm bằng `scripts/kiem_loi.py dem` (số viết bằng chữ, chữ chỉ hiện trên màn hình không tính), ghi kèm quy ước đếm mà mã in ra.
 
 | # | Nhịp | Vị trí | Việc phải làm |
 |---|---|---|---|
@@ -41,5 +41,8 @@ Và các câu kiểm của mình:
 - Ai xuất hiện "đúng lúc" phải có lý do đã cài. Người ở nhà được nhắc tên ở cuối đã có lý do từ đầu tập chưa?
 - Cú chạm ở nhịp 1 và cú phá lệ ở nhịp 8 có khác nhau đủ rõ không (tập 1 còn yếu ở chỗ này: hai lần mất hình)?
 - Vật cản có được xử lý không (cột có đổ không, ai giữ thay)?
+- Vật, chỗ ngồi hay trạng thái nào đã kể ra rồi về sau khác đi? Với từng cái, lời hoặc hình đã cho thấy lúc đổi chưa (vật mới từ đâu ra, vật cũ đi đâu), và hình có khớp các chữ "hết", "tất cả", "chỉ", "vẫn còn" của lời không? (Tập 1: gạch xí chỗ rồi cả sân ngồi ghế, người dùng hỏi ngay.)
+- Mỗi lượt lời đã rõ ai nói chưa? Mục "Vai và giọng" có đủ mọi vai có lượt lời không?
+- `kiem_loi.py dem` đã đạt trên bản này chưa?
 - Phép bỏ tật: giữ nguyên hoàn cảnh, bỏ tật đã cài của Xôi; mắt xích nào của cách gỡ mất đi? Không mắt xích nào mất thì tật chưa phải chìa khoá.
 - Hành tinh có đang sống bình thường không, hay cả hành tinh chỉ tồn tại để phục vụ cái lệ?

@@ -41,6 +41,8 @@ Dùng viet-nhu-nguoi ở chế độ sửa bản nháp, chỉ kèm các luật c
 ## Ghi chú từ
 
 - "Đồ xôi" (hấp xôi bằng chõ) là cách nói tự nhiên ở miền Bắc, dùng được trong lời Xôi. Đừng sửa thành "đổ xôi".
-- Từ giọng AI hay đọc sai thì đổi cách nói, giữ nghĩa: ở chuyện cũ, một giọng đọc "vạch" thành "vặt" ở 13/14 bản thu, nên câu thoại phải đổi sang chữ khác; ở tập Một Cái Tivi, "bà Tằm" đổi thành "bà Thơm" và "hạt đậu" thành "hạt đỗ". Kiểm phiên âm từng câu có từ khoá manh mối.
+- Từ giọng AI hay đọc sai thì đổi cách nói, giữ nghĩa (làm TRƯỚC khi kịch bản được duyệt; sau khi duyệt thì theo mục "Khi phải đổi chữ sau lúc duyệt" của file bản lời thu, và máy chép lời chép sai chưa đủ để kết luận giọng đọc sai): ở chuyện cũ, một giọng đọc "vạch" thành "vặt" ở 13/14 bản thu, nên câu thoại phải đổi sang chữ khác; ở tập Một Cái Tivi, "bà Tằm" đổi thành "bà Thơm" và "hạt đậu" thành "hạt đỗ". Kiểm phiên âm từng câu có từ khoá manh mối.
 - Số có chữ số 0 ở giữa giọng Bắc đọc "linh": "1203" là "mười hai linh ba". Con số nào xuất hiện lại trong series thì chọn một cách đọc, ghi vào hồ sơ và giữ nguyên. Không đọc như số tiền.
 - Giữ các con số đã ghi trong hồ sơ series.
+
+Sau khi sửa giọng xong, chạy lại `scripts/kiem_loi.py dem`: nối hai câu ngắn bằng từ nối có thể tạo ra một cụm quá 12 tiếng giữa hai dấu ngắt.

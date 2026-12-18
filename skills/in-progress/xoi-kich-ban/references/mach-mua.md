@@ -3,7 +3,7 @@
 ## Nguyên tắc
 
 - Mỗi tập trọn vẹn với người mới xem lần đầu: khoảng 95% chuyện riêng, 5% móc nối. Không tóm tắt tập trước.
-- Móc nối chỉ qua: nhà của Xôi (bà nội, mẹ, bố, sau này là em trai), cuốn vở bản đồ hành tinh mỗi tập thêm một hình vẽ, nhân vật của hành tinh cũ đi ngang, và câu móc cuối tập nếu tập sau có chỗ trả.
+- Móc nối chỉ qua: nhà của Xôi (bà nội, mẹ, bố, sau này là em trai), cuốn vở bản đồ hành tinh (hồ sơ mùa ghi thêm một hành tinh sau mỗi tập; cuốn vở có lên hình hay không là tuỳ từng tập, không bắt buộc), nhân vật của hành tinh cũ đi ngang, và câu móc cuối tập nếu tập sau có chỗ trả.
 - Nhãn tập: "Tập N · Hành tinh ..." (tập ra mắt "Tập 1 · Hành tinh Một Cái Tivi").
 - Mỗi hành tinh là một ký ức đời thường đã tra có nguồn. Thứ tự hành tinh do người dùng chọn.
 - Không để cả mùa một màu: xen hài, căng, ấm. Kiểu lời giải buồn (người đặt lệ từng mất mát) tối đa 2 lần cả mùa, không hai tập liền.

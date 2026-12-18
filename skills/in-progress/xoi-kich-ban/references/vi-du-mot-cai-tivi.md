@@ -1,6 +1,6 @@
 # Mẫu: Tập 1 · Hành tinh Một Cái Tivi, kèm chú thích
 
-Bản 8, người dùng duyệt ngày 18/12/2026. 573 tiếng theo cách đếm lời đọc; độ dài thật đo lại sau khi chọn giọng. Bản 8 chỉ khác bản 7 (đã qua soát chốt) ở các câu do chính hai AI đề xuất hoặc câu cũ được trả lại, đều nằm sau điểm cắt đoán mù.
+Bản 8, người dùng duyệt ngày 18/12/2026. 575 tiếng theo `kiem_loi.py dem` (lúc duyệt ghi 573 theo một cách đếm tay); lời dẫn đã duyệt dài 155,8 giây. Bản 8 chỉ khác bản 7 (đã qua soát chốt) ở các câu do chính hai AI đề xuất hoặc câu cũ được trả lại, đều nằm sau điểm cắt đoán mù.
 
 ## Cái làm được (giữ ở mọi tập)
 
@@ -151,3 +151,35 @@ Bố hỏi cái ổn áp chạy tốt không. Tôi bảo con quên chưa cắm. 
 Chữ trên màn hình: giây đầu "CẢ SÂN CHỪA LỐI. TÔI NGỒI VÀO." · nhãn "Tập 1 · Hành tinh Một Cái Tivi" · góc "Truyện hư cấu." · câu hỏi cuối: "Nhà bạn ai là người xoay ăng-ten?"
 Ghi chú đọc: chữ "ăng-ten" không có trong lời đọc; nghỉ nửa nhịp trước "Là tôi." và trước "Là một cái cột tre."
 Đạo cụ: tivi đời cũ thu sóng qua ăng-ten, dây nối thẳng vào máy; chân cột tre cắm trong ống sắt xoay được, không đổ; cột cổng là chỗ cao và thoáng nhất sân.
+
+## Bổ sung theo luật sau ngày duyệt
+
+Kịch bản ở trên giữ nguyên như bản người dùng đã duyệt. Nó được viết trước ba luật mới (dấu câu cho giọng máy, nhãn vai cho từng lượt lời, vật đổi phải thấy lúc đổi). Phần này cho thấy bản đó thiếu gì theo luật hiện giờ, và đã được bù ở đâu. Tập sau phải có sẵn các phần này ngay trong kịch bản đem trình.
+
+**Số tiếng.** `kiem_loi.py dem` đếm ra 575 tiếng (quy ước đếm bản 1, "tivi" tính hai tiếng). Con số 573 ghi ở đầu mẫu là số đếm tay cũ, không dựng lại được.
+
+**Bốn cụm quá 12 tiếng giữa hai dấu ngắt** (mã bắt được), và dấu phẩy mà bản lời thu đã thêm; chữ không đổi:
+
+| Trong kịch bản | Trong bản lời thu |
+|---|---|
+| cứ tivi bật là cả sân phải chừa một lối rộng hai viên gạch (15) | cứ tivi bật, là cả sân phải chừa một lối rộng hai viên gạch |
+| Tôi sang đây chỉ để trả bà Thơm cái ổn áp bố tôi sửa (14) | Tôi sang đây, chỉ để trả bà Thơm cái ổn áp bố tôi sửa |
+| Chỉ có mấy người ngồi tít đằng sau lườm cái ổn áp bố tôi sửa (15) | Chỉ có mấy người ngồi tít đằng sau, lườm cái ổn áp bố tôi sửa |
+| Vừa nãy gió vặn cột thì lại có ai ngồi chắn mất lối (13) | Vừa nãy gió vặn cột, thì lại có ai ngồi chắn mất lối |
+
+**Vai và giọng** (mục kịch bản thiếu; đây là dàn vai của lời dẫn người dùng đã duyệt):
+
+- Xôi: mọi dòng không có nhãn, và câu hét "Ngồi xuống! Chừa lối cho cháu!".
+- Bà Thơm: một câu. Cu Tí: một câu. Anh Lâm: hai đoạn. Cả sân: "Được rồi!". Bố: câu khép.
+- Câu hỏi cuối không đọc thành lời, chỉ hiện chữ.
+
+**Hai chỗ kịch bản để ngỏ người nói**, và cách đã thu:
+
+- "Ba năm anh xem phim từ cổng. Không tiếng, người trên màn hình bé như hạt đỗ. Ba năm, anh chưa xem trọn một tập nào." đứng ngay sau đoạn thoại của anh Lâm: là Xôi kể.
+- "Bố gật gù: vậy là còn ổn. Chưa hỏng lại lần nào.": Xôi kể "Bố gật gù:", giọng bố nói phần sau. Người dùng duyệt bản thu như vậy.
+
+**Vật đổi: gạch và ghế.** Lời: "Rồi người lớn đến, gạt hết gạch đi." Dòng [HÌNH] chỉ có một bàn chân gạt gạch, nên không ai thấy ghế từ đâu ra. Dòng [HÌNH] đúng luật sẽ là:
+
+> [HÌNH: người lớn xách ghế đẩu vào sân, gạt hàng gạch xí chỗ ra mép sân rồi đặt ghế xuống]
+
+Vì lời nói "gạt hết gạch", các cảnh sau không còn đứa trẻ nào ngồi trên gạch; gạch nằm dồn ở mép sân. Đây là cách bù do bên kiểm duyệt đề nghị cho khâu hình, chưa phải điều người dùng đã chốt.

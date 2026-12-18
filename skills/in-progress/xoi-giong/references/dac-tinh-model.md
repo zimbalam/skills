@@ -22,7 +22,7 @@ Không chép một dòng TÀI LIỆU thành lời khẳng định khi nói với
 | Vai người lớn tuổi, nói chậm | Giọng nhân bản trên MiniMax, hạ tốc độ | MiniMax có ô tốc độ; v4 không có | TAI NGƯỜI DÙNG (bố ở 0,80) |
 | Tiếng nhiều người hô cùng lúc | Chồng nhiều lớp eleven_v4, thêm một lớp giọng Vbee | Bản người dùng chọn ở tập 1: 12 lớp v4 cộng Vbee Ngân Hà | TAI NGƯỜI DÙNG |
 | Giọng trẻ con | Giọng nhân bản của người dùng trước; Vbee có giọng trẻ con sẵn (Việt Bách) | Cu Tí tập 1 là giọng nhân bản chiendo. Việt Bách: người dùng nói gần giống trẻ con nhất nhưng "nói như bị bệnh ngắn lưỡi" | TAI NGƯỜI DÙNG |
-| Tiếng cười, thở dài, tiếng đệm | Thử riêng từng tiếng trên một câu mẫu, không cho vào lượt mốc | Trên giọng nhân bản MiniMax 2.8 HD, "(chuckle)" chỉ ra 0,7 giây im lặng | ĐÃ ĐO |
+| Tiếng cười, thở dài, tiếng đệm | Thử riêng từng tiếng trên một câu mẫu, không cho vào lượt mốc | Trên giọng nhân bản MiniMax 2.8 HD qua Vibi, "(chuckle)" không phát ra tiếng nào | ĐÃ ĐO |
 
 Một model mới hơn không tự động hơn. Ở tập 1, cùng là eleven_v4, một giọng thư viện nghe tốt hơn bản v3 của nó, một giọng khác lại bị chê hụt hơi (MỘT MẪU, TỆP ĐÃ NÉN). Thử từng giọng trên từng model.
 
@@ -58,7 +58,7 @@ Một model mới hơn không tự động hơn. Ở tập 1, cùng là eleven_v
 - Có ô tốc độ (0,5 đến 2). TÀI LIỆU. Tốc độ lệch 0,05 gần như không đổi gì nghe được (ba mức 0,78, 0,80, 0,85 dài gần bằng nhau). ĐÃ ĐO. Giọng bố ở 0,80 được người dùng chọn; ở 0,75 Gemini nghe là lè nhè (MỘT MẪU, TỆP ĐÃ NÉN).
 - Có ô cao độ (số nguyên từ -12 đến 12). TÀI LIỆU. Không đổi cao độ của giọng người dùng đã chọn.
 - Trang giọng nhân bản của Vibi KHÔNG có ô cảm xúc ở bất kỳ model MiniMax nào trong 10 model nó mở. ĐÃ ĐO. API gốc của MiniMax có tham số cảm xúc (happy, sad, angry, fearful, disgusted, surprised, calm, fluent), mỗi lần tạo một cảm xúc. TÀI LIỆU. Ta không gọi được tham số đó qua Vibi.
-- Tài liệu nói 2.8 nhận tiếng đệm trong ngoặc tròn: (laughs), (chuckle), (sighs), (gasps), (breath) và các tiếng khác. TÀI LIỆU. Trên giọng nhân bản qua Vibi, "(chuckle)" không bị đọc thành chữ nhưng chỉ ra 0,7 giây im lặng, không có tiếng cười. ĐÃ ĐO. Các tiếng đệm khác: CHƯA KIỂM.
+- Tài liệu nói 2.8 nhận tiếng đệm trong ngoặc tròn: (laughs), (chuckle), (sighs), (gasps), (breath) và các tiếng khác. TÀI LIỆU. Trên giọng nhân bản qua Vibi, "(chuckle)" không bị đọc thành chữ và cũng không phát ra tiếng cười: ở lời "<#0.4#> (chuckle)" tệp chỉ có một quãng lặng 0,69 giây, gộp cả dấu chấm và dấu nghỉ 0,4 giây. ĐÃ ĐO. Các tiếng đệm khác: CHƯA KIỂM.
 - Dấu nghỉ `<#x#>`, x là số giây, đặt giữa hai đoạn chữ; không đặt ở đầu, ở cuối, hay hai cái liền nhau. TÀI LIỆU. Dấu "..." thêm khoảng 1,2 giây nghỉ. ĐÃ ĐO
 - **Dấu câu và cách ngắt dòng là thứ đổi cách diễn rõ nhất.** Ví dụ đã đo: câu của cu Tí chỉ được máy chép đúng "Cho ma" ở bản viết "Cho ma! Ma nó, cũng xem phim." ĐÃ ĐO
 - Giọng nhân bản chép cả thói quen nói của mẫu: mẫu nói chậm thì bản nhân bản nói chậm. MỘT MẪU, TỆP ĐÃ NÉN

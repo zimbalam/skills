@@ -22,7 +22,7 @@ Mỗi AI một việc khác nhau. Phiên Gemini nào không tự mô tả đư�
 
 ## 0. Đọc trước
 
-- File khoá của tập (mọi điều người dùng đã chốt) và sổ tệp duyệt của tập.
+- [Luật chung cho mọi khâu](references/luat-chung-moi-khau.md), rồi file khoá của tập (mục A người dùng đã chốt, mục B người làm tự quyết) và sổ tệp duyệt của tập.
 - File giọng đã chốt của series, nếu có: vai nào đã có giọng thì dùng đúng dòng đó, không thử lại.
 - [Đặc tính từng model giọng](references/dac-tinh-model.md): model nào giàu cảm xúc, nhận thẻ gì, có ô tốc độ không, đọc tiếng Việt ra sao, và mỗi điều đó đã đo hay mới đọc tài liệu. Chọn model cho vai mới hoặc cho một câu cần cảm xúc thì bắt đầu từ bảng "Chọn nhanh theo việc" trong đó. Tài liệu cũ hơn một tháng hoặc công cụ có model mới thì đọc lại tài liệu chính thức và sửa file đó trước khi thử. Người dùng: "nghiên cứu kỹ tài liệu về các model nữa".
 - Bản lời thu, làm theo file "bản lời thu" của skill `xoi-kich-ban`. So sha256 của kịch bản với sổ trước khi dùng.
@@ -36,10 +36,10 @@ Mỗi AI một việc khác nhau. Phiên Gemini nào không tự mô tả đư�
 
 1. **Làm lại đúng cách của người dùng trước.** Nếu người dùng đã tự thử một giọng, hỏi họ dùng model và thiết lập nào, thu đúng như vậy làm lượt mốc, rồi mới đổi. Lỗi thật: thu giọng của người dùng trên một model ép sẵn, chèn thêm tiếng đệm và dấu nghỉ, rồi nén đỉnh; người dùng nghe ra ngay: "khi tôi làm file tay lại ra chất giọng khác".
 2. **Đặt lại thiết lập trước mỗi lượt và đọc lại từ trang.** Trang giọng nhân bản của Vibi giữ model và thông số của lần dùng trước; bấm "Reset values" rồi đọc model, ngôn ngữ, tốc độ, cao độ, âm lượng đang hiện và ghi vào nhật ký của chính lượt đó.
-3. **Mỗi lượt thu khác lượt mốc đúng một thứ, và ghi tên thứ đó.** Ba lần bấm cùng một thiết lập không phải ba lượt. Người dùng: "thông số đều như nhau". Thứ được đổi: dấu câu hoặc cách ngắt dòng của lời, dấu nghỉ, tốc độ, model. Không đổi cao độ của một giọng người dùng đã chọn, vì nó đổi chính chất giọng.
+3. **Mỗi lượt thu khác lượt mốc đúng một thứ, và ghi tên thứ đó.** Ba lần bấm cùng một thiết lập không phải ba lượt. Người dùng: "thông số đều như nhau". Trước khi gửi, mở phần thông tin của từng tệp trên công cụ và đối chiếu với nhật ký: thông số phải khác nhau đúng ở thứ đã ghi là đổi. Thứ được đổi: dấu câu hoặc cách ngắt dòng của lời, dấu nghỉ, tốc độ, model. Không đổi cao độ của một giọng người dùng đã chọn, vì nó đổi chính chất giọng.
 4. **Thử cả model, không chỉ mặc định.** Người dùng: "việc bạn làm giọng toàn để mặc định là chính thì tôi loại hết lượt giọng này đến lượt giọng khác là phải." Một model mới hơn không tự động hơn: thử từng giọng.
 5. **Thử trên một câu mẫu trước.** Mỗi vai một câu, chạy đủ lưới các thứ có thể đổi, xem thứ nào thật sự đổi cách diễn, rồi chỉ dùng những thứ có tác dụng. Lần đo ở tập Một Cái Tivi: dấu câu đổi rõ nhất; tốc độ lệch 0,05 gần như không đổi gì.
-6. **Lời gửi cho máy là lời trơn có đủ dấu câu.** Tiếng đệm trong ngoặc và dấu nghỉ là thứ để thử riêng, không nằm trong lượt mốc. Trên giọng nhân bản MiniMax, tiếng cười khẽ ghi trong ngoặc chỉ ra một quãng lặng 0,7 giây. Dấu nghỉ không đặt ở đầu hay cuối lời. Không dùng chỉ dẫn thì thào, nói khẽ, chậm rãi.
+6. **Lời gửi cho máy là lời trơn có đủ dấu câu.** Tiếng đệm trong ngoặc và dấu nghỉ là thứ để thử riêng, không nằm trong lượt mốc. Trên giọng nhân bản MiniMax qua Vibi, tiếng cười khẽ ghi trong ngoặc không phát ra tiếng nào. Dấu nghỉ không đặt ở đầu hay cuối lời. Không dùng chỉ dẫn thì thào, nói khẽ, chậm rãi.
 7. **Vai người lớn tuổi** thu chậm hơn bằng tốc độ, theo ý người dùng (bố ở 0,8), không bằng chỉ dẫn.
 
 ## 3. Tệp đưa tới tai người dùng
