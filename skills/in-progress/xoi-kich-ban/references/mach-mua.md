@@ -1,36 +1,46 @@
-# Mạch mùa (13 tập)
+# Mạch mùa: bản đồ hành tinh
 
 ## Nguyên tắc
 
 - Mỗi tập trọn vẹn với người mới xem lần đầu: khoảng 95% chuyện riêng, 5% móc nối. Không tóm tắt tập trước.
-- Móc nối chỉ qua: nhân vật của tập khác đi ngang trong cảnh hài, câu móc cuối tập (nếu tập sau có chỗ trả), và tờ điều 13.
-- Câu hỏi lớn của mùa (người dùng chốt 16/12): tờ điều 13 từng có chữ nhưng đã bị xé, trên bảng chỉ còn mép giấy rách dưới cái ghim. Ba câu hỏi treo: tờ ấy viết gì, ai viết, ai xé và vì sao. Trả lời ở tập cuối; lời giải vẫn phải là chuyện người thật và qua bước chọn lời giải.
-- Cách gợi: mép giấy rách có mặt trên hình ở mọi tập có bảng nội quy, lời không nhắc. Cứ 2–3 tập mới có một câu nhắc bằng lời, mỗi lần thêm đúng một dữ kiện nhỏ (màu mực còn sót, ai tránh nhìn chỗ ấy, ai từng thấy tờ giấy). Ghi từng dữ kiện vào sổ manh mối chung, mục "Còn treo", để tập cuối trả đủ và không mâu thuẫn.
-- Không để tập nào phụ thuộc tờ 13 để hiểu chuyện của nó.
-- Nhãn tập: "Tập N · Điều số X" (tập ra mắt "Tập 1 · Điều số 9").
-- Ít nhất 4/13 tập có mối nguy vật lý hoặc an ninh thật (ngập, cháy, điện, kẹt thang, kẻ gian). Không để cả mùa là bí mật tình cảm.
-- Kiểu bi ("người viết luật mất người thân") tối đa 2 lần cả mùa, không hai tập liền. Xen kẽ bi, hài, căng.
+- Móc nối chỉ qua: nhà của Xôi (bà nội, mẹ, bố, sau này là em trai), cuốn vở bản đồ hành tinh mỗi tập thêm một hình vẽ, nhân vật của hành tinh cũ đi ngang, và câu móc cuối tập nếu tập sau có chỗ trả.
+- Nhãn tập: "Tập N · Hành tinh ..." (tập ra mắt "Tập 1 · Hành tinh Một Cái Tivi").
+- Mỗi hành tinh là một ký ức đời thường đã tra có nguồn. Thứ tự hành tinh do người dùng chọn.
+- Không để cả mùa một màu: xen hài, căng, ấm. Kiểu lời giải buồn (người đặt lệ từng mất mát) tối đa 2 lần cả mùa, không hai tập liền.
+- Tránh hành tinh trùng đề tài một video vừa đăng của kênh cùng thể loại (hành tinh Mất Điện không làm tập ra mắt vì lý do này).
+- Đang mở, chờ người dùng: bao nhiêu tập diễn ra hẳn ở nhà; khi nào em trai xuất hiện; cách Xôi đi tới các hành tinh có cần lên hình không.
 
-## Bảng kiểu twist
+## Bảng kiểu lời giải
 
-Mỗi kiểu dùng tối đa 2 lần cả mùa, không hai tập liền. Cột ví dụ chỉ là gợi ý; mỗi tập vẫn qua bước chọn lời giải.
+Mỗi kiểu dùng tối đa 2 lần cả mùa, không hai tập liền. Mỗi tập vẫn qua bước chọn lời giải.
 
-| Kiểu | Câu hỏi lời giải trả lời | Gợi ý |
+| Kiểu | Câu hỏi lời giải trả lời | Đã dùng |
 |---|---|---|
-| Di tích một biến cố (bi) | Thói quen bắt đầu từ chuyện gì? | Điều 9 (tập 1) |
-| Ký hiệu / công dụng bị hiểu sai | Thứ này thật ra báo hiệu gì, dùng làm gì? | Điều 1 đồ đỏ, điều 8 ghế đá, điều 11 gõ cửa (chỉ chọn tối đa 2) |
-| Bẫy chống kẻ gian | Luật dị này giúp cư dân nhận ra ai? | Kẻ giả danh thợ điện nước lừa các cụ ở nhà một mình |
-| Lỗi kỹ thuật nguy hiểm bị "dân gian hoá" | Toà có hỏng hóc chết người nào mà người lớn dọa trẻ cho tránh xa? | Rò điện mùa nồm, ống hút mùi dội khí gas, cửa thoát hiểm chỉ mở một chiều, thang máy (điều 10, ông Toàn) |
-| Đảo vai | Người tưởng đáng sợ hoá ra là ai trong câu chuyện? | Ông/bà lập dị tầng X là người đặt luật hoặc được cả tầng che chở |
-| Lời nói dối thiện ý bị vỡ | Luật nghe ghê để giấu chuyện gì, và khi nào buộc phải phá? | Nhà có người chạy thận/trực đêm; Xôi phải phá luật đúng giờ cấm để cứu họ |
-| Người đặt luật từng gây ra chuyện (hài) | Ai là người đầu tiên vi phạm? | Điều 7 bác Tuấn |
-| Trò chơi thành lệ | Cả toà đang cùng làm gì mà không ai nói? | Điều 2 tắt đèn 9 giờ |
-| Chia thời gian một chỗ chung | Vì sao chỉ cấm đúng giờ đó? | Điều 12 sân thượng hoàng hôn |
+| Lệ che chở một người làm việc thầm lặng | Cái lệ kỳ quặc này giúp ai làm được việc gì? | Tập 1 (người xoay ăng-ten) |
+| Ký hiệu hoặc công dụng bị hiểu sai | Thứ này thật ra báo hiệu gì, dùng làm gì? | |
+| Di tích một biến cố | Thói quen bắt đầu từ chuyện gì? | |
+| Đảo vai | Người tưởng khó tính hoá ra là ai trong câu chuyện? | |
+| Lời nói dối thiện ý | Lệ nghe ghê để giấu chuyện gì, và khi nào buộc phải phá? | |
+| Người đặt lệ từng là người phá đầu tiên (hài) | Ai là người đầu tiên vi phạm? | |
+| Trò chơi thành lệ | Cả xóm đang cùng làm gì mà không ai nói? | |
+| Chia nhau một thứ dùng chung | Vì sao chỉ cấm đúng giờ đó, đúng chỗ đó? | |
 
-Hai kiểu cuối dễ có cái giá vặt: chỉ dùng khi phá luật dẫn tới mất mát không lấy lại được hoặc nguy hiểm thật. Cảnh báo của ChatGPT: điều 4, 5, 11 đều có tiếng động ở cửa, dễ thành cùng lời giải "có người bên kia đang nghe"; chọn cơ chế khác nhau ở bước 2.
+Hai kiểu cuối dễ có cái giá vặt: chỉ dùng khi phá lệ dẫn tới mất mát không lấy lại được.
 
-## Bảng theo dõi (cập nhật ở bước 10)
+## Kho mầm truyện
 
-| Tập | Điều | Trạng thái | Người viết luật | Kiểu twist | Tật Xôi dùng | Nhân vật đi ngang | Mầm cho tập sau | Tờ 13 có nhắc? |
+Chép từ mục "Mầm truyện" của các ghi chú tra ký ức. Mỗi mầm ghi nguồn (file ghi chú nào) và trạng thái (chưa dùng, đang viết, đã dùng). Mầm là ý thô, chưa qua skill; dùng thì đi từ bước 1.
+
+| Mầm | Từ ghi chú | Trạng thái |
+|---|---|---|
+| Hành tinh Mất Điện | ý thô của ChatGPT, chưa tra | chưa dùng, không làm sớm |
+| Hành tinh Hai Hồi Chuông (hai hồi chuông là "đã tới nơi") | ý thô của ChatGPT, chưa tra | chưa dùng |
+| Hành tinh Thuê Truyện (tập cuối phải trả trước mười một giờ) | ý thô của ChatGPT, chưa tra | chưa dùng |
+| Hành tinh Chợ Sớm (mặc cả bằng ngón tay) | ý thô của ChatGPT, chưa tra | chưa dùng |
+| Đêm mất điện, tivi chạy ắc quy, hình co lại rồi tắt | ky-uc-tra-cuu.md của Một Cái Tivi | chưa dùng |
+
+## Bảng theo dõi (cập nhật ở bước 11)
+
+| Tập | Hành tinh | Trạng thái | Ai đặt lệ | Kiểu lời giải | Tật Xôi dùng | Việc nhà đưa Xôi tới | Nhân vật có thể trở lại | Mầm cho tập sau |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 9 | Nháp (đang dựng) | Bà Hằng | Di tích một biến cố | Leo chậm, 68 cân | Nguyên, bà nội | (chưa có) | không |
+| 1 | Một Cái Tivi | Đã duyệt kịch bản (18/12/2026) | Bà Thơm, ba năm trước | Lệ che chở một người làm việc thầm lặng | Hỏi dai, 68 cân | Trả cái ổn áp bố sửa | Bà Thơm, anh Lâm, cu Tí, ông bán khoai | (chưa có) |

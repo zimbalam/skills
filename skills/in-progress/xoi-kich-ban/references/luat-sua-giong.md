@@ -9,7 +9,7 @@ Dùng viet-nhu-nguoi ở chế độ sửa bản nháp, chỉ kèm các luật c
 1. Đổi dữ kiện: số, tên, tuổi, mốc giờ, số nhà, manh mối, thứ tự sự việc, ai nói câu nào.
 2. Thêm câu nói thẳng người xem kiểu MC ("Bạn đoán coi.", "Khoan, còn nữa.", "Nghe vô lý hông?").
 3. Ép phương ngữ: thêm từ địa phương hay tiểu từ chỉ để câu nghe "Bắc hơn" ("nhé", "cơ", "đấy", "chứ lị" dày đặc). Xưng hô theo vai và thẻ giọng; gọi người lớn tuổi là "bà", "ông". Bài học thử mù vòng 2 (khi Xôi còn giọng Nam): ép phương ngữ, như 10 lần "bả" và 5 lần "hổng" trong một tập, bị cả hai giám khảo chê. Từ nào làm giọng AI đọc sai thì sửa ngay tại câu đó.
-4. Xếp liền ba câu trở lên chỉ có 2 đến 3 chữ. Chỉ giữ câu ngắt ở 1 đến 2 điểm rơi thật (câu bật mí, câu chốt cao trào, như "Tầng 7. Ting."). Nghe mù bằng giọng Bắc (Gemini, 5 lượt, 15/12): câu ngắn thắng ở nhịp hành động và câu bật mí (ba cú gõ 5/5, "Cái kẻng là bà Hằng" 3/5); khoảnh khắc bị cắt ngang thì một câu "vừa... thì..." tự nhiên hơn (3/5). Các đoạn tả còn lại nối bằng dấu phẩy và từ nối; trên chữ, giữ mọi chuỗi câu ngắt bị chấm tụt khoảng 1 điểm. Tránh chuỗi "vì... nên... nhưng..." (nghe văn viết).
+4. Xếp liền ba câu trở lên chỉ có 2 đến 3 chữ. Chỉ giữ câu ngắt ở 1 đến 2 điểm rơi thật (câu bật mí, câu chốt cao trào, như "Là tôi." hay "Tôi xoay lại. Nét."). Nghe mù bằng giọng Bắc (Gemini, 5 lượt, 15/12): câu ngắn thắng ở nhịp hành động và câu bật mí (ví dụ từ tập điều 9 của chuyện cũ: ba cú gõ 5/5, câu bật mí 3/5); khoảnh khắc bị cắt ngang thì một câu "vừa... thì..." tự nhiên hơn (3/5). Các đoạn tả còn lại nối bằng dấu phẩy và từ nối; trên chữ, giữ mọi chuỗi câu ngắt bị chấm tụt khoảng 1 điểm. Tránh chuỗi "vì... nên... nhưng..." (nghe văn viết).
 5. Bỏ chi tiết tạo cảm xúc hoặc câu thoại đặc trưng của nhân vật.
 6. Thêm "cứ", "mới", "phải", "hễ" khi bản nháp không có ý lặp lại hay bắt buộc (ChatGPT bắt lỗi này là đổi nghĩa nhẹ).
 7. Dùng "chẳng" dày: nghe già hơn tuổi 15, ưu tiên "không" hoặc "chả". Không gọi nhân vật là "ông ta", "bà ta": gọi tên hoặc "ông ấy", "bà ấy".
@@ -35,12 +35,12 @@ Dùng viet-nhu-nguoi ở chế độ sửa bản nháp, chỉ kèm các luật c
   - "vậy" → "thế", "đó" → "ấy", "đấy" ở chỗ nói miệng; "nhắn tôi", "gọi tôi" → "nhắn cho tôi", "gọi cho tôi"
   - tiểu từ: "nha" → "nhé" hoặc "nhá" (dùng thưa, tránh giọng MC), "ha" → "nhỉ", "á" giữa câu → "ấy" hoặc bỏ, "nè" → "này"
 - **Không đổi** hàng loạt những từ hai miền đều dùng hoặc đổi nghĩa khi thay: "kêu" nghĩa là phát ra tiếng, "bệnh" trong "bệnh viện", "bệnh tim", "chén trà", "nón lá", "rớt mạng", "tới" (người Bắc vẫn dùng), "coi chừng". Giữ "coi như", "trông coi", "chén rượu", "cây số". Giữ "lèo nhèo" vì đó là tên kênh và tật của Xôi (Gemini đề xuất "léo nhéo", không theo).
-- **Nối thoại cứng:** "Thằng Nguyên nhắn tôi:" đổi thành "Thằng Nguyên nhắn sang:" hoặc "nhắn cho tôi".
+- **Nối thoại cứng:** "Thằng bạn nhắn tôi:" đổi thành "Thằng bạn nhắn sang:" hoặc "nhắn cho tôi".
 - Câu dựng đà, câu chốt lặp ý, bài học.
 
 ## Ghi chú từ
 
 - "Đồ xôi" (hấp xôi bằng chõ) là cách nói tự nhiên ở miền Bắc, dùng được trong lời Xôi. Đừng sửa thành "đổ xôi".
-- Từ giọng AI hay đọc sai thì đổi cách nói, giữ nghĩa: tập 9, giọng bà Hằng đọc "vạch" thành "vặt" ở 13/14 bản thu, nên câu thoại đổi sang "mốc đỏ". Kiểm phiên âm từng câu có từ khoá manh mối.
+- Từ giọng AI hay đọc sai thì đổi cách nói, giữ nghĩa: ở chuyện cũ, một giọng đọc "vạch" thành "vặt" ở 13/14 bản thu, nên câu thoại phải đổi sang chữ khác; ở tập Một Cái Tivi, "bà Tằm" đổi thành "bà Thơm" và "hạt đậu" thành "hạt đỗ". Kiểm phiên âm từng câu có từ khoá manh mối.
 - Số nhà giọng Bắc đọc "linh": "1203" là "mười hai linh ba". Cư dân cũng đọc từng chữ số ("bảy không bốn"); chọn một kiểu cho mỗi căn, ghi vào hồ sơ và giữ suốt series. Không đọc như số tiền.
 - Giữ các con số đã ghi trong hồ sơ series.

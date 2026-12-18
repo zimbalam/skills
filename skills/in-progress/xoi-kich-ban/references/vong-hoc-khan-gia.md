@@ -26,7 +26,7 @@ Tên chỉ số trong Studio có thể đổi; ghi theo tên đang hiện.
 
 - Dưới khoảng 1.000 lượt xem: chỉ ghi, không kết luận (ngưỡng ước đoán, chỉnh lại khi có dữ liệu kênh).
 - Điểm rơi giữ chân chỉ là giả thuyết: đối chiếu với hình, giọng và bình luận trước khi đổ cho một câu kịch bản.
-- Sau 3 tập liên tiếp: chỉ sửa lỗi lặp lại ở cả 3 tập, so cùng một nhịp (ví dụ cả 3 đều rơi mạnh ngay sau nhịp đọc điều luật).
+- Sau 3 tập liên tiếp: chỉ sửa lỗi lặp lại ở cả 3 tập, so cùng một nhịp (ví dụ cả 3 đều rơi mạnh ngay sau nhịp nêu cái giá của cái lệ).
 - Sau 5–6 tập: mới sửa cấu trúc khung (tỉ lệ nhịp, số cảnh hài, độ dài).
 - Luôn đọc kèm bình luận: người xem khen câu nào, chê chỗ nào vô lý, đoán twist sớm ở đâu.
 - Câu hỏi cuối: ghi mỗi tập dùng dạng nào (ký ức, hai phe, chỉ chữ trên màn hình hay có đọc) cạnh số bình luận và tỉ lệ xem hết, để sau 5–6 tập chọn dạng theo số thật.
