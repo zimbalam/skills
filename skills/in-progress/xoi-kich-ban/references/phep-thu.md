@@ -4,22 +4,28 @@ Vì sao bỏ điểm 1–10: cùng một bản, hai lần chấm lệch 0,4–1 
 
 ## 1. Đoán mù
 
-**Điểm cắt** (theo file đáp án đã khoá ở bước 4):
-- Cắt sớm: khoảng 30% đầu, ngay trước nhịp rắc rối. Kiểm phần mở có làm lộ đáp án chính không.
+**Điểm cắt** (ghi trong file đáp án đã khoá ở bước 4, bằng đúng câu hoặc dòng hình cuối cùng của đoạn trích):
+- Cắt sớm: luôn nằm trước "nhịp sớm nhất được phép nối ra". Khoảng 30% đầu là mốc tham khảo, không phải luật: ở tập Một Cái Tivi điểm cắt là câu "Ông dúi cho tôi một củ để tôi im.", trước lúc Xôi thấy cái cột.
 - Cắt muộn (chỉ khi đoạn giữa đưa thêm manh mối quyết định): ngay trước "nhịp sớm nhất được phép nối ra". Phiên mới, không dùng lại phiên cắt sớm.
-- Mốc duy nhất để kết luận lộ là "nhịp sớm nhất được phép nối ra" đã khoá trong `dap_an.md`. Đoán ra sau mốc ấy là đúng chủ ý.
+- Đoán ra sau mốc được phép nối ra là đúng chủ ý.
 
-**Chạy**: Gemini, ba phiên mới, cùng [prompt đoán](prompt-doan-twist.md), không phiên nào thấy câu trả lời của phiên khác. Câu hỏi mở ("chuyện gì đang xảy ra, tiếp theo thế nào"), không hỏi trúng vào bí ẩn để khỏi dắt người đọc. Claude tự đối chiếu câu đoán với đáp án đã khoá.
+**Đoạn trích** là đúng những gì người xem nhận được tới điểm cắt: lời đọc, hành động và vật trên hình, âm thanh, chữ trên màn hình, theo đúng thứ tự. Chỉ bỏ ghi chú hậu trường mà người xem không thể thấy hay nghe (tên tệp, ghi chú cho người dựng, chú "chơi chữ bằng hình"). Không được gọt đoạn trích cho kín hơn bản đem trình: nếu một dòng [HÌNH] diễn giải quá tay, sửa ngay ở kịch bản rồi tạo lại đoạn trích từ bản đã sửa.
 
-Vì sao ba phiên: trên cùng một tập, năm lượt thử cho 1/3, 3/3, 0/3, 1/3, 0/3. Một phiên đơn lẻ có thể rơi vào bất kỳ ô nào, nên một lần đoán không đủ để kết luận. ChatGPT không chạy đoán mù vì đã đọc bản đầy đủ ở lượt soát logic của cùng vòng; muốn thêm người đọc độc lập thì dùng một phiên ChatGPT mới chưa thấy tập này và ghi riêng, không cộng vào ba phiên.
+**Chạy**: Gemini, ba phiên mới, cùng [prompt đoán](prompt-doan-twist.md), không phiên nào thấy câu trả lời của phiên khác. Thêm một phiên ChatGPT mới, chưa từng thấy tập này, cùng prompt và cùng đoạn trích, ghi riêng làm đối chứng: ba phiên Gemini dùng chung một model và một prompt nên có thể cùng lệch một kiểu. Claude tự đối chiếu câu đoán với đáp án đã khoá, không hỏi AI "trúng hay trượt". Claude không tự làm một phiếu đoán mù vì đã biết đáp án.
 
-**Ngưỡng lộ:**
+Mỗi phiên cho đúng một phiếu, lấy từ khả năng duy nhất nó nêu, xếp vào một trong bốn loại: đúng có căn cứ (trích được câu, hình, âm dẫn tới đáp án), đúng thiếu căn cứ, gần đúng, sai hoặc "chưa đủ dữ kiện".
+
+**Ngưỡng:**
 
 | Kết quả | Làm gì |
 |---|---|
-| Từ 2/3 phiên nêu đúng đáp án chính, có căn cứ cụ thể | CHẶN, trừ khi điểm cắt nằm sau mốc được phép nối ra (ghi lý do). Sửa phần mở, dòng [HÌNH] hoặc chỗ đặt manh mối, rồi đoán mù lại trên ba phiên mới. |
-| 1/3 nêu đúng hoặc gần đúng | Claude ghi chuỗi suy luận từ các câu, hình, âm phiên đó trích. CHẶN nếu chuỗi ấy dẫn chắc tới đáp án chính (từ một câu gần như nói thẳng, hoặc ghép vài chi tiết lại là đủ). Nếu chỉ là đoán theo mô-típ quen với mức chắc thấp: ghi lại, không sửa. |
-| 0/3 | Đạt phần lộ. |
+| Từ 2/3 phiên Gemini đúng có căn cứ | CHẶN, trừ khi điểm cắt nằm sau mốc được phép nối ra (ghi lý do). Sửa kịch bản rồi đoán mù lại trên phiên mới. |
+| Một phiên bất kỳ, kể cả phiên ChatGPT đối chứng, có chuỗi suy luận dẫn chắc tới đáp án (một câu gần như nói thẳng, hoặc ghép vài chi tiết là đủ) | CHẶN, ghi rõ từng mắt xích của chuỗi. Mức chắc chắn tự khai thấp không cứu được. |
+| Có dấu hiệu trúng nhưng chưa tới hai dòng trên: đúng thiếu căn cứ, gần đúng, trúng theo mô-típ quen | Claude ghi chuỗi suy luận và kết luận kèm lý do. Không tự động tính là đạt. |
+| Không phiên nào có căn cứ đủ mạnh | Chưa phát hiện lộ qua các phiên đã chạy. |
+| Thiếu một phiên bắt buộc sau lượt chạy lại | Thiếu kết quả kiểm. |
+
+Giới hạn của phép đo, phải nhớ khi đọc kết quả: 2/3 là ngưỡng vận hành tạm, chưa được hiệu chỉnh. Nếu mỗi phiên có 50% khả năng đoán ra thì vẫn có 12,5% khả năng nhận 0/3, nên "0/3" nghĩa là "chưa phát hiện lộ", không phải "chắc chắn kín". Dãy 1/3, 3/3, 0/3, 1/3, 0/3 của tập Một Cái Tivi đo trên năm bản khác nhau, nên nó cho thấy sửa kịch bản có tác dụng chứ chưa đo được độ ổn định của phép thử. Mỗi lượt lưu nguyên đoạn trích, điểm cắt, prompt, tên model và câu trả lời từng phiên, để về sau hiệu chỉnh bằng cách chạy lặp trên cùng một đầu vào.
 
 Không đổi đáp án sau khi xem kết quả. Muốn dời trọng tâm thì sửa phần mở cho khớp câu hỏi mới, khoá lại đáp án, thử lại trên phiên mới.
 
@@ -27,13 +33,14 @@ AI đọc chữ chăm chú hơn người lướt TikTok, nhưng không thấy h�
 
 ## 2. Kiểm bản đầy đủ (công bằng và rõ ràng)
 
-ChatGPT (phiên mới, lượt riêng) và Gemini (trong phiên soát khán giả, khác các phiên đoán) đọc bản đầy đủ và trả lời:
-- Vì sao có cái lệ (một câu).
-- Xôi đã làm gì khiến kết quả thay đổi (một câu).
-- Với từng mắt xích thiết yếu Claude liệt kê (không nói mắt xích nào quan trọng nhất): khán giả thấy nó lần đầu ở câu/hình nào; Xôi biết nó từ lúc nào; có mắt xích nào chỉ xuất hiện đúng lúc cần cứu nguy không.
-- Chi tiết nào không có việc.
+ChatGPT, hai lượt ở hai phiên mới, theo [prompt soát logic](prompt-soat-logic.md):
 
-**Ngưỡng:**
+- **Lượt hiểu truyện:** chỉ đưa kịch bản. Hỏi: vì sao có cái lệ (một câu); Xôi đã làm gì khiến kết quả thay đổi (một câu); chi tiết nào không có việc. Không đưa danh sách mắt xích ở lượt này: danh sách ấy gần như là lời giải, đưa kèm thì không còn đo được người đọc có tự hiểu truyện không.
+- **Lượt mắt xích:** kịch bản kèm danh sách mắt xích thiết yếu (không nói mắt xích nào quan trọng nhất). Với từng mắt xích: khán giả thấy nó lần đầu ở câu, hình hay âm nào; Xôi biết nó từ lúc nào; nó có chỉ xuất hiện đúng lúc cần dùng không.
+
+Gemini trả lời hai câu của lượt hiểu truyện trong phiên soát khán giả, cũng không kèm danh sách mắt xích.
+
+**Ngưỡng kiểm bản đầy đủ:**
 - **Không công bằng (CHẶN)**: có mắt xích thiết yếu chỉ xuất hiện lúc cần dùng, hoặc Xôi dùng điều mà Xôi chưa thể biết.
 - **Chưa rõ (CHẶN)**: trả lời sai lý do của cái lệ hoặc sai việc Xôi làm, và chỉ ra được câu gây hiểu sai. Thiếu một ý phụ không tính.
 
@@ -49,7 +56,7 @@ Ghi trước tiêu chí phân thắng bại. Mỗi AI đọc cả hai bản, nh�
 
 AI đề xuất nhãn kèm bằng chứng; Claude chốt nhãn.
 
-- **CHẶN** (kiểm chứng được): mâu thuẫn dữ kiện; đứt mắt xích nhân quả; twist lộ hoặc không công bằng theo ngưỡng trên; câu trả lời "chưa rõ" theo ngưỡng trên; sai an toàn (hành vi nguy hiểm được kể như không có hậu quả); từ hoặc tên dễ bị giọng AI đọc sai; chi tiết sai giọng Hà Nội hoặc đời sống miền Bắc; chi tiết ký ức không có trong ghi chú tra ký ức mà được kể như chuyện ai cũng từng sống; đồ vật chạy khác đời thật; câu văn dịch hoặc sách vở đủ làm người nghe cụt hứng; 5 giây đầu không có biến cố hay yếu tố lạ; một đoạn trên 15 giây chỉ kể/giải thích, không có hình mới hay bước ngoặt; kết bằng bài học hoặc câu triết lý; câu hỏi màn hình dài quá 10 chữ.
+- **CHẶN** (kiểm chứng được): mâu thuẫn dữ kiện; đứt mắt xích nhân quả; twist lộ hoặc không công bằng theo ngưỡng trên; câu trả lời "chưa rõ" theo ngưỡng trên; sai an toàn (hành vi nguy hiểm được kể như không có hậu quả); từ hoặc tên dễ bị giọng AI đọc sai; chi tiết sai giọng Hà Nội hoặc đời sống miền Bắc; chi tiết ký ức không có trong ghi chú tra ký ức mà được kể như chuyện ai cũng từng sống; đồ vật chạy khác đời thật; câu văn dịch hoặc sách vở đủ làm người nghe cụt hứng; 5 giây đầu không có biến cố hay yếu tố lạ; một đoạn trên 15 giây chỉ kể/giải thích, không có hình mới hay bước ngoặt (đoạn 10 đến 15 giây thì tối đa là NÊN SỬA); kết bằng bài học hoặc câu triết lý; câu hỏi màn hình dài quá 10 chữ.
 - **NÊN SỬA**: cảnh hài yếu, cảm xúc chưa tới, câu văn dịch không gây cụt hứng, chi tiết thừa nhỏ.
 - **TUỲ**: sở thích câu chữ.
 
@@ -57,4 +64,9 @@ Duyệt khi 0 lỗi CHẶN và phép thử đạt. Không chờ AI nói "sẵn s
 
 ## 5. Chi phí
 
-Một tập đi đủ luồng: 6 lượt gọi AI (bước 6: 1 ChatGPT soát logic; bước 8: 3 phiên Gemini đoán mù, 1 ChatGPT kiểm bản đầy đủ, 1 Gemini khán giả). Mỗi vòng sửa chỉ gọi lại phép thử mất hiệu lực; đoán mù lại chỉ khi đổi phần mở, dòng [HÌNH] trước điểm cắt hoặc manh mối. Lượt soát chốt trên bản đem trình thêm 2 lượt (ChatGPT logic, Gemini khán giả), cộng 3 phiên đoán mù nếu có chữ trước điểm cắt bị đổi.
+Tới hết bước 8 với một điểm cắt: 8 lượt gọi AI (bước 6: 1 ChatGPT soát logic; bước 8: 3 phiên Gemini và 1 phiên ChatGPT đoán mù, 2 lượt ChatGPT kiểm bản đầy đủ, 1 Gemini khán giả). Có điểm cắt muộn thì thêm 4. Mỗi vòng sửa chỉ gọi lại phép thử mất hiệu lực. Lượt soát chốt trên bản đem trình thêm 2 lượt (ChatGPT logic, Gemini khán giả), cộng các phiên đoán mù nếu thứ gì trước điểm cắt bị đổi.
+
+## 6. Chỗ không theo góp ý của AI, kèm lý do
+
+- Gemini đề nghị đổi prompt đoán mù thành "đọc lướt như khán giả xem video ngắn". Không theo: phép thử này cố ý nghiêm hơn người xem thật, vì bỏ lọt một chỗ lộ đắt hơn bắt nhầm. Đã theo phần còn lại của góp ý: mỗi phiên một khả năng duy nhất, được trả lời "chưa đủ dữ kiện" ngay câu đầu, bỏ câu hỏi về chi tiết thừa.
+- Gemini đề nghị hạ mục tiêu độ dài xuống 2:15 đến 2:45. Theo một nửa: người dùng đã nói 2:50 không sao, nên nhắm 2:20 đến 2:50, trần cứng 2:55 đo trên bản dựng thật.

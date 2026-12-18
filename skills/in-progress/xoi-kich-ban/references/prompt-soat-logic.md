@@ -42,7 +42,7 @@ Trước tiên nhắc lại ngắn gọn sáu mục bạn được hỏi. Rồi 
 3. Manh mối: cài mà không trả, trả mà chưa cài, chi tiết không có việc.
 4. Thực tế và an toàn: đồ vật thời đó có chạy đúng như đời thật không; chi tiết ký ức nào không có trong ghi chú tra ký ức mà được kể như chuyện ai cũng từng sống; chi tiết sai với đời sống quê miền Bắc (ghi "cần Claude kiểm" nếu không chắc); hành vi nguy hiểm được kể như không có hậu quả.
 5. Tật của Xôi: giữ nguyên hoàn cảnh, bỏ tật đã cài; mắt xích nào của cách gỡ mất đi? Nếu không mắt xích nào mất, ghi lỗi.
-6. Cái lệ và hành tinh: lệ có bám đúng câu chữ ở câu mở suốt tập không; phạm vi của lệ có rõ không (cấm gì, với ai, lúc nào); vì sao cả sân theo lệ suốt bao năm mà không ai hỏi; hai sự việc giống nhau có dễ bị người xem nhập làm một không; mỗi câu đùa hoặc vật được cài có được trả đúng chữ không, và có lần cắt gọt nào làm mất một ý mà đoạn sau cần không.
+6. Cái lệ và hành tinh: lệ có bám đúng câu chữ ở câu mở suốt tập không; phạm vi của lệ có rõ không (cấm gì, với ai, lúc nào); vì sao cả sân theo lệ suốt bao năm mà không ai hỏi; nếu trong tập có hai sự việc giống nhau thì chúng có dễ bị nhập làm một không; câu đùa được cài có được trả bằng chữ khoá người nghe nhận ra không, vật được cài có được dùng lại không; có ý nào đoạn sau cần mà đoạn trước không còn nói.
 
 Đánh giá quyết định của nhân vật theo điều họ biết và cái giá họ chịu, không theo lý tưởng.
 Với mỗi lỗi: vị trí, hậu quả với người xem, nhãn đề xuất (CHẶN: mâu thuẫn, đứt nhân quả, sai thực tế dễ bị bắt lỗi, sai an toàn, từ/tên dễ đọc sai; NÊN SỬA; TUỲ), cách sửa tối đa 2 câu giữ hướng truyện, ưu tiên một hành động nhìn thấy được hơn là thêm lời giải thích. Nếu trong hướng hiện tại không có cách vá, nói thẳng điểm đó.
@@ -50,7 +50,9 @@ Không viết lại cả bài, không đề xuất cốt truyện khác, không 
 Cuối cùng: điều cần cập nhật vào hồ sơ series nếu được duyệt.
 ```
 
-## Bước 8: kiểm bản đầy đủ
+## Bước 8: kiểm bản đầy đủ (hai lượt)
+
+Lượt hiểu truyện, phiên mới. Không kèm danh sách mắt xích: danh sách ấy gần như là lời giải.
 
 ```text
 Không dùng bất kỳ công cụ nào, không đọc hay ghi file, không chạy lệnh. Trả lời bằng tiếng Việt.
@@ -58,9 +60,20 @@ Không dùng bất kỳ công cụ nào, không đọc hay ghi file, không ch�
 Đây là một truyện ngắn (kịch bản video ngắn, người kể Xôi Thịt 15 tuổi):
 <dán bản đầy đủ>
 
+Trước tiên nhắc lại ngắn gọn ba câu hỏi dưới đây. Rồi trả lời:
 1. Vì sao có cái lệ trong truyện? (một câu)
 2. Xôi đã làm gì khiến kết quả thay đổi? (một câu)
-3. Với từng mắt xích dưới đây: khán giả thấy nó lần đầu ở câu nào (trích); Xôi biết nó từ lúc nào; nó có chỉ xuất hiện đúng lúc cần dùng không.
+3. Chi tiết nào nêu ra mà không có việc gì trong truyện? Trích câu; không có thì ghi "không có".
+```
+
+Lượt mắt xích, phiên mới khác (không dùng lại phiên trên):
+
+```text
+Không dùng bất kỳ công cụ nào, không đọc hay ghi file, không chạy lệnh. Trả lời bằng tiếng Việt.
+
+Đây là một truyện ngắn (kịch bản video ngắn, người kể Xôi Thịt 15 tuổi):
+<dán bản đầy đủ>
+
+Trước tiên nhắc lại ngắn gọn việc được giao. Rồi với từng mắt xích dưới đây: khán giả thấy nó lần đầu ở câu, hình hay âm thanh nào (trích); Xôi biết nó từ lúc nào; nó có chỉ xuất hiện đúng lúc cần dùng không; không tìm thấy thì ghi "vắng".
 <liệt kê mắt xích thiết yếu, không đánh dấu cái nào quan trọng>
-4. Chi tiết nào nêu ra mà không có việc gì trong truyện? Trích câu.
 ```

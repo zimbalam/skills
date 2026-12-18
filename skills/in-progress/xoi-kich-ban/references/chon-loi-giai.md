@@ -17,7 +17,8 @@ Mỗi hướng phải mọc từ một chi tiết có trong ghi chú tra ký ứ
 
 - Không chọn hướng theo khẩu vị của AI.
 - Không chọn ý siêu hình, chuyện người đã khuất làm lời giải.
-- Câu hỏi thử: đọc lời giải cho một người 35 đến 45 tuổi, họ có buột miệng kể một chuyện của nhà họ không?
+- Câu hỏi thử: đọc lời giải cho một người 35 đến 45 tuổi, họ có buột miệng kể một chuyện của nhà họ không? Đây là câu tự hỏi để xếp ưu tiên, không phải lý do loại: chưa có người thật để hỏi thì ghi là phỏng đoán.
+- Người xem thiếu niên chưa sống thời đó vẫn phải theo được: câu đố và miếng hài phải hiểu được mà không cần ký ức, ký ức chỉ là lớp thưởng thêm cho người lớn.
 
 ## Loại ngay
 

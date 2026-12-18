@@ -15,7 +15,8 @@ Có hai thứ: **bảng nháp** của tập đang viết, và **sổ chung** c�
 
 | Manh mối | Cài ở (nhịp, câu hoặc giây) | Trả ở | Trạng thái |
 |---|---|---|---|
-| Sợi dây đen chạy dọc mép lối ra cổng | nhịp 7, chỉ hình | Xôi lần theo dây ra cột | đã trả |
+| Sợi dây đen chạy dọc mép lối ra cổng | nhịp 7, hình rồi lời | Xôi lần theo dây ra cột | đã trả |
+| Cái lối chạy chéo, không hướng ra giữa cổng | toàn cảnh đầu, chỉ hình | Xôi áp má xuống gạch ngắm dọc lối | đã trả |
 
 ### Ai biết gì
 | Nhân vật | Biết từ lúc nào | Điều biết |

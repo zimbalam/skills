@@ -16,20 +16,20 @@ Quy trình này quyết bằng phép thử có căn cứ, không bằng điểm 
 | Ai | Việc |
 |---|---|
 | Claude | Chủ biên: tra ký ức, chọn hướng, dàn khung, viết, sửa, chốt nhãn lỗi, quyết khi hai AI bất đồng, giữ hồ sơ. |
-| ChatGPT (Codex CLI) | Soát logic ở mỗi vòng; kiểm mắt xích trên bản đầy đủ; soát chốt bản đem trình. |
-| Gemini (agy CLI) | Đoán mù (ba phiên mới mỗi lượt); soát bằng mắt khán giả (hook, hài, nhịp, giọng Hà Nội, đóng tập) kèm kiểm mắt xích; nghe khi cần so âm thanh. |
+| ChatGPT (Codex CLI) | Soát logic ở mỗi vòng; kiểm bản đầy đủ (hai lượt: hiểu truyện, rồi mắt xích); soát chốt bản đem trình; một phiên đoán mù đối chứng ghi riêng. |
+| Gemini (agy CLI) | Đoán mù (ba phiên mới mỗi lượt); soát bằng mắt khán giả (hook, hài, nhịp, giọng Hà Nội, cài cắm, đóng tập); nghe khi cần so âm thanh. |
 | Người dùng | Chọn hành tinh, chọn hướng lời giải, quyết ký ức nào "giống", duyệt bản cuối, duyệt dữ kiện ghi vào hồ sơ. |
 
-Mỗi AI một việc khác nhau. Ba phiên đoán mù là một phép đo lặp lại, không phải ba bên làm trùng việc.
+Mỗi AI một việc khác nhau. Các phiên đoán mù là một phép đo lặp lại, không phải nhiều bên làm trùng việc phản biện.
 
 **Gọi AI.** Mỗi lượt một phiên mới, bắt đầu với ngữ cảnh trống, chạy trong một thư mục tạm trống, không kèm nhận xét của bên kia. Prompt mở bằng câu cấm dùng công cụ. Dùng nguyên các file prompt trong `references/`: mỗi ràng buộc trong đó sinh ra từ một lỗi thật của chính AI ấy, nên không rút gọn khi gọi.
 
 - ChatGPT, việc suy luận (soát logic, kiểm mắt xích, soát chốt): `codex exec --skip-git-repo-check -s read-only -m gpt-6.3-astra -c model_reasoning_effort="high" -o out.md - < prompt.txt`
-- Gemini, đoán mù và mắt khán giả: gọi thẳng `agy.exe` với `--model gemini-4-neon-high --mode plan --sandbox --print-timeout 300s`. Đặt prompt vào một file trong thư mục tạm và cho phép đọc đúng file ấy. Không đưa prompt nhiều dòng qua một lớp shell trung gian: ngày 18/12/2026 cách đó chỉ chuyển đi dòng đầu, Gemini trả lời mà chưa hề thấy câu hỏi.
-- Trước khi tin một câu trả lời, kiểm phần đầu của nó có nhắc lại đúng các câu hỏi đã đánh số không. Không nhắc lại thì coi như chưa nhận đủ prompt, chạy lại.
+- Gemini, đoán mù và mắt khán giả: gọi thẳng `agy.exe` với `--model gemini-4-neon-high --mode plan --sandbox --print-timeout 300s`. Đặt prompt vào một file trong thư mục tạm; câu lệnh gọi chỉ nói "đọc đúng file prompt này rồi làm theo, ngoài ra không dùng công cụ nào". Không đưa prompt nhiều dòng qua một lớp shell trung gian: ngày 18/12/2026 cách đó chỉ chuyển đi dòng đầu, Gemini trả lời mà chưa hề thấy câu hỏi.
+- Trước khi tin một câu trả lời, kiểm phần đầu của nó có nhắc lại đúng các câu hỏi đã đánh số không. Cả ba file prompt đều có sẵn câu yêu cầu nhắc lại. Không nhắc lại thì coi như chưa nhận đủ prompt, chạy lại một lần.
 - Luôn ghi tên model trong lệnh và đọc tên model ở dòng đầu phiên, không tin lời model tự nhận. Bảng chia model của dự án đổi thì theo bảng mới.
 - Lỗi kỹ thuật (mã thoát khác 0, kết quả rỗng, thiếu mục): chạy lại một lần, lượt chạy lại không tính thêm phiếu. Vẫn lỗi thì ghi "thiếu dữ liệu", không tự viết thay.
-- Không gọi được bên nào thì tự soát theo đúng prompt của bên ấy và ghi rõ là tự soát.
+- Không gọi được bên nào thì Claude được tự soát logic, giọng và hình thức theo đúng prompt của bên ấy, ghi rõ là tự soát. Tự soát không thay được phiếu đoán mù (Claude đã biết đáp án) và không tính là "hai bên đã soát chốt": thiếu các kết quả đó thì trạng thái là Thiếu kết quả kiểm.
 - Việc của kênh Xôi chỉ chạy ở phiên làm việc của kênh Xôi, không mượn phiên của kênh khác dù đang rảnh.
 
 ## Chọn việc
@@ -64,13 +64,15 @@ Người dùng (18/12/2026): "bạn tra càng nhiều bạn càng có nhiều c�
 
 1. Nói được trong một câu, đứa trẻ nghe là hiểu.
 2. Thấy được trên người hoặc trên sân, không cần giải thích.
-3. Có cái giá: một con số hoặc mốc giờ, và có người mất thứ không lấy lại được nếu sai lệ. Cái giá là chuyện đời thường (lỡ đoạn kết bộ phim, mất chỗ, bị phạt ngồi riêng), không phải phép lạ hay tai hoạ bịa ra.
-4. Cảnh đầu của đời sống dưới lệ khiến người xem hỏi "lỡ sai thì sao?".
+3. Có cái giá: một con số hoặc mốc giờ, và có người mất thứ không lấy lại được nếu sai lệ (lỡ đoạn kết bộ phim cả năm mới chiếu). Cái giá là chuyện đời thường, không phải phép lạ hay tai hoạ bịa ra. Hình phạt gỡ lại được (bị ra ngồi riêng, bị mắng) là màu sắc, chưa phải cái giá.
+4. Cảnh đầu của đời sống dưới lệ đặt ra câu hỏi "lỡ sai thì sao?": chỉ ra được câu hoặc hình nào làm việc đó.
 5. Lệ do một người hoặc một nhà đặt, nói được ai đặt, từ bao giờ, và vì sao người khác chịu theo.
-6. Cả hành tinh sống bình thường; chính hàng xóm cũng không hiểu cái lệ và mỗi người đoán một kiểu. Thiếu câu này người xem sẽ nghĩ "hành tinh nó thế" và hết tò mò.
+6. Cả hành tinh sống bình thường; phần đông hàng xóm theo lệ vì quen mà không rõ lý do, mỗi người đoán một kiểu, và có lý do hợp lý cho việc họ không hỏi (lệ có từ lâu, người đặt lệ đáng nể, hỏi thì bị gạt đi). Người đặt lệ và người được lệ che chở thì biết. Trong tập phải có một câu hoặc hình cho thấy chính người ở đó cũng thấy cái lệ là lạ; thiếu nó người xem sẽ nghĩ "hành tinh nó thế" và hết tò mò.
 7. Tên hành tinh gọi tên ký ức ("Một Cái Tivi"), không lộ bí mật.
 
-Thiếu câu nào thì chỉnh ý tưởng rồi kiểm lại.
+Thêm một phép đối chứng: nếu không ai theo lệ thì đúng chuyện gì xảy ra, với ai? Trả lời được bằng một câu có nhân quả vật lý thì lệ có lý do thật.
+
+Thiếu câu nào thì chỉnh ý tưởng rồi kiểm lại, tối đa hai lần. Vẫn thiếu thì trình người dùng câu còn thiếu và đề nghị đổi lệ hoặc đổi hành tinh.
 
 ## 3. Chọn lời giải
 
@@ -84,15 +86,16 @@ Dàn theo [khung tập](references/khung-tap.md). Trước khi viết, ghi vào 
 - **Đáp án chính** và các cách diễn đạt tương đương; **bất ngờ phụ** nếu có.
 - **Ai đặt lệ, từ bao giờ, vì sao mọi người theo.**
 - **Nhịp sớm nhất** người xem được phép nối ra đáp án chính.
+- **Điểm cắt đoán mù:** ghi đúng câu hoặc dòng hình cuối cùng của đoạn trích, luôn nằm trước nhịp sớm nhất ở trên.
 - **Nghi phạm giả:** lời đoán sai của hàng xóm hoặc của chính Xôi, trông như lời giải nhưng không phải.
-- **Mắt xích thiết yếu** của lời giải và của cách gỡ (tập Một Cái Tivi: cột ăng-ten dựng ở cổng; gió làm cột lệch nên phải có người giữ; từ cổng nhìn dọc lối thấy được màn hình; ngồi vào lối là che mắt người giữ cột; Xôi 68 cân ghì được cột).
+- **Mắt xích thiết yếu** của lời giải và của cách gỡ, mỗi mắt xích ghi nó thuộc loại nào: ký ức có nguồn, cơ chế ngoài đời đã kiểm, hay hư cấu của tập (tập Một Cái Tivi: cột ăng-ten dựng ở cổng; gió làm cột lệch nên phải có người giữ; từ cổng nhìn dọc lối thấy được màn hình; ngồi vào lối là che mắt người giữ cột; Xôi 68 cân ghì được cột).
 - **Phép bỏ tật** và **cái giá Xôi trả.**
 
 Lập sổ manh mối nháp của tập theo [sổ manh mối](references/so-manh-moi.md). Chỉ bước 11 mới chép vào sổ chung.
 
 ## 5. Viết nháp
 
-**Độ dài** đặt theo giây, không theo số chữ: cả tập (kể cả thẻ kết) dưới 3:00 trọn, là giới hạn của YouTube Shorts; nhắm 2:20 đến 2:55. Người dùng (18/12/2026): "2:50 chả sao cả", và số đo các kênh cùng thể loại cũng dài 132 đến 175 giây. Ngân sách chữ = số giây lời đọc × tốc độ đo được của giọng đang dùng × 0,82 đến 0,88 (trừ khoảng lặng và tiếng động). Giọng các vai được chọn lại sau mỗi lần đổi thế giới truyện, nên đo lại tốc độ trên giọng đã chọn rồi mới chốt số tiếng; mốc cũ của giọng Minh Khôi là 3,98 tiếng mỗi giây. Đếm theo lời đọc thật, số đổi thành chữ. Không tăng tốc giọng để chữa dài, và không viết dày chữ hơn để đuổi theo tốc độ đọc của kênh khác: thứ cần giữ là mật độ sự kiện, cứ khoảng 10 giây có một việc mới, một tiếng cười hoặc một hình mới. Vượt ngân sách thì cắt câu giải thích trước; không cắt manh mối, câu cài hay miếng hài.
+**Độ dài** đặt theo giây, không theo số chữ: cả tập (kể cả thẻ kết) phải dưới 3:00, là giới hạn của YouTube Shorts; vượt là rơi khỏi luồng Shorts. Nhắm 2:20 đến 2:50 và coi 2:55 đo trên bản dựng thật là trần cứng, để còn chỗ cho khoảng lặng, tiếng động và thẻ kết. Người dùng (18/12/2026): "2:50 chả sao cả", và số đo các kênh cùng thể loại cũng dài 132 đến 175 giây. Tính lại tổng giây sau bước 7, sau lượt chỉnh nhỏ, và sau khi có giọng thật. Ngân sách chữ = số giây lời đọc × tốc độ đo được của giọng đang dùng × 0,82 đến 0,88 (trừ khoảng lặng và tiếng động). Giọng các vai được chọn lại sau mỗi lần đổi thế giới truyện, nên đo lại tốc độ trên giọng đã chọn rồi mới chốt số tiếng; mốc cũ của giọng Minh Khôi là 3,98 tiếng mỗi giây. Đếm theo lời đọc thật, số đổi thành chữ. Không tăng tốc giọng để chữa dài, và không viết dày chữ hơn để đuổi theo tốc độ đọc của kênh khác: thứ cần giữ là mật độ sự kiện, cứ khoảng 10 giây có một việc mới, một tiếng cười hoặc một hình mới. Vượt ngân sách thì cắt câu giải thích trước; không cắt manh mối, câu cài hay miếng hài.
 
 **Câu chữ**
 
@@ -114,15 +117,15 @@ Lập sổ manh mối nháp của tập theo [sổ manh mối](references/so-man
 
 **Cài cắm** (người dùng, 18/12/2026: "kịch bản nên cài cắm những miếng hài vào cho đỡ chán và những phép ẩn dụ, nhiều nghĩa nhưng dễ hiểu người nghe có thể đoán được")
 
-Mỗi tập có ít nhất một miếng thuộc mỗi kiểu 1 và 2, và tìm một chỗ cho kiểu 3:
+Mỗi tập tìm chỗ cho kiểu 1 và kiểu 2, và thử một chỗ cho kiểu 3. Đây là thứ phải đi tìm, không phải chỉ tiêu phải đủ: kiểu nào không có chỗ tự nhiên thì ghi "chưa có" khi trình, không cài gượng cho đủ số.
 
-1. **Câu đùa cài rồi trả.** Một câu buồn cười ở nửa đầu được trả lại ở nửa sau bằng một nghĩa mới. "Chắc người tôi chắn sóng" được trả ở cổng: "Hoá ra tôi không chắn sóng. Tôi chắn mắt anh Lâm." Câu trả phải dùng lại đúng chữ của câu cài.
+1. **Câu đùa cài rồi trả.** Một câu buồn cười ở nửa đầu được trả lại ở nửa sau bằng một nghĩa mới. "Chắc người tôi chắn sóng" được trả ở cổng: "Hoá ra tôi không chắn sóng. Tôi chắn mắt anh Lâm." Câu trả gọi lại chữ khoá của câu cài ("chắn", "im") để người nghe nhận ra, không cần lặp nguyên câu.
 2. **Câu hai nghĩa dễ đoán.** Người nghe tự nối được, lời không giải thích. "Chả biết thầy trò Đường Tăng đã lấy được kinh chưa", rồi cả sân quay ra cổng hô "Được rồi!" (vừa trả lời câu hỏi "được chưa" của người xoay ăng-ten, vừa như trả lời Xôi).
 3. **Chơi chữ trả bằng hình.** Khi một chữ trong lời có hai nghĩa, để hình diễn nghĩa thứ hai và lời im lặng. Ghi ở dòng [HÌNH] kèm chú "chơi chữ bằng hình, lời không nhắc". Miếng này chỉ có trên hình nên người xem lần đầu có thể lỡ; vì vậy nó không được gánh manh mối hay cảm xúc chính.
 
 Một miếng cài gượng thì bỏ: nếu câu trả phải bẻ văn mới chèn được ("Củ khoai mua tôi im vẫn nằm trong túi" bị cả hai AI chê là văn dịch), cắt câu đó và giữ chỗ trả tự nhiên hơn. Cơ chế cài cắm học từ các kênh khác được, câu chữ thì không chép.
 
-**Dòng [HÌNH] và [SFX]** đặt ở ít nhất 4 chỗ: giây 0 đến 3 (hình động và một âm đặc trưng của ký ức); mỗi cảnh hài (một khung hình cụ thể); ít nhất một manh mối chỉ có trên hình ở nửa đầu, lời không đọc; nhịp lật (đổi nhịp âm thanh hoặc góc hình rõ). Mỗi đoạn lời có một dòng [HÌNH], viết theo đúng thứ tự lời đọc. Dòng [HÌNH] tả điều mắt thấy, không dùng chữ mang nghĩa của lời giải: bản 3 của tập Một Cái Tivi bị đoán trúng ở cả ba phiên vì một dòng tả "như có ai đang dò".
+**Dòng [HÌNH] và [SFX]** đặt ở ít nhất 4 chỗ: giây 0 đến 3 (hình động và một âm đặc trưng của ký ức); mỗi cảnh hài (một khung hình cụ thể); ít nhất một manh mối chỉ có trên hình ở nửa đầu, lời không đọc; nhịp lật (đổi nhịp âm thanh hoặc góc hình rõ). Ngoài bốn chỗ bắt buộc đó, mỗi đoạn lời nên có một dòng [HÌNH], viết theo đúng thứ tự lời đọc. Dòng [HÌNH] chỉ tả điều người xem sẽ thấy; không thêm lời diễn giải mà hình không cho thấy: bản 3 của tập Một Cái Tivi bị đoán trúng ở cả ba phiên vì một dòng tả màn hình nhiễu "như có ai đang dò". Ghi chú cho người dựng thì để trong ngoặc và đánh dấu là hậu trường.
 
 **Cuối kịch bản** ghi "Chữ trên màn hình" (giây đầu 5 đến 8 chữ nêu cú phá lệ, nhãn "Tập N · Hành tinh ...", "Truyện hư cấu." ở góc, câu hỏi cuối), "Ghi chú đọc" (số dễ đọc sai, từ mượn, chỗ nghỉ ở cao trào) và "Đạo cụ" (đồ vật thời xưa chạy thế nào ngoài đời, để khâu vẽ không vẽ sai).
 
@@ -142,9 +145,9 @@ Sửa xong, đối chiếu từng cảnh với bản mốc: tên, số, mốc gi
 
 Theo [phép thử](references/phep-thu.md). Luồng cơ bản:
 
-1. Đoán mù: Gemini, ba phiên mới, chỉ đọc đoạn trích, cùng [prompt đoán](references/prompt-doan-twist.md).
-2. ChatGPT, phiên mới: bản đầy đủ, kiểm từng mắt xích và hỏi lại hai ý chính.
-3. Gemini, phiên mới khác các phiên đoán: [prompt khán giả](references/prompt-khan-gia.md), có kèm phần kiểm mắt xích.
+1. Đoán mù: Gemini, ba phiên mới, chỉ đọc đoạn trích, cùng [prompt đoán](references/prompt-doan-twist.md). Thêm một phiên ChatGPT mới chưa từng thấy tập, cùng prompt, ghi riêng làm đối chứng.
+2. ChatGPT, kiểm bản đầy đủ, hai lượt ở hai phiên mới: lượt hiểu truyện (chỉ kịch bản, hai câu hỏi), rồi lượt mắt xích (kịch bản kèm danh sách mắt xích).
+3. Gemini, phiên mới khác các phiên đoán: [prompt khán giả](references/prompt-khan-gia.md).
 
 Kết luận theo ngưỡng trong file phép thử.
 
@@ -154,13 +157,14 @@ Kết luận theo ngưỡng trong file phép thử.
 
 | Đã đổi | Chạy lại |
 |---|---|
-| Phần mở, dòng [HÌNH] trước điểm cắt, hoặc câu chữ làm đổi cách hiểu một manh mối | Đoán mù, ba phiên mới |
+| Bất cứ thứ gì người xem nhận được trước một điểm cắt: lời, hình, âm thanh, chữ trên màn hình, thứ tự cảnh, hoặc chính điểm cắt | Đoán mù lại ở đúng điểm cắt có đầu vào thay đổi, phiên mới |
 | Mắt xích hay nhân quả | Kiểm bản đầy đủ |
 | Câu chữ thuần giọng | Soát lại đoạn đó và các nhịp phụ thuộc |
 
-- Tối đa 2 vòng sửa cho lỗi CHẶN sau bước 8. Hết vòng 2, chốt một trong ba trạng thái: **Đủ điều kiện trình duyệt** (0 lỗi CHẶN, phép thử đạt), **Còn lỗi CHẶN**, **Thiếu kết quả kiểm**.
-- Khi không còn lỗi CHẶN, được thêm đúng một lượt chỉnh nhỏ (lỗi NÊN SỬA, ý của người dùng). Sau lượt này chạy một lượt **soát chốt** trên chính bản sẽ đem trình: ChatGPT soát logic, Gemini mắt khán giả, và đoán mù lại nếu có chữ nào trước điểm cắt bị đổi. Mỗi lần cắt cho gọn là một lần dễ cắt nhầm mắt xích: ở tập Một Cái Tivi, lượt cắt cho gọn đã làm mất câu "chưa xem trọn một tập nào" và soát chốt bắt được.
-- Bản đem trình mà chưa qua soát chốt thì nói rõ là chưa, và chỗ nào đổi sau lượt soát cuối.
+- Ngân sách cho một hướng truyện, tính cho toàn bộ quá trình sau bước 8 kể cả lỗi lộ ra ở lượt soát chốt: tối đa 2 vòng sửa lỗi CHẶN và đúng một lượt chỉnh nhỏ. Lượt chỉnh nhỏ là lượt chỉ sửa lỗi NÊN SỬA và ý của người dùng, không đổi đáp án, mắt xích hay thứ tự manh mối; đổi các thứ đó thì tính là một vòng sửa CHẶN. Chỉ mở ngân sách mới khi người dùng đồng ý đổi hướng hoặc đổi lệ, hoặc khi chính người dùng yêu cầu sửa thêm.
+- Bản nào đem trình cũng qua một lượt **soát chốt** trên đúng bản đó, dù có lượt chỉnh nhỏ hay không: ChatGPT soát logic, Gemini mắt khán giả, và đoán mù lại theo bảng trên.
+- Trạng thái chỉ chốt sau lượt soát chốt, là một trong ba: **Đủ điều kiện trình duyệt** (0 lỗi CHẶN, mọi phép thử còn hiệu lực trên đúng bản đem trình), **Còn lỗi CHẶN**, **Thiếu kết quả kiểm** (bản đã đổi sau lượt soát cuối, hoặc thiếu một phép thử). Bản mang trạng thái Thiếu kết quả kiểm vẫn được gửi để xin ý người dùng, nhưng phải gọi đúng tên trạng thái. Mỗi lần cắt cho gọn là một lần dễ cắt nhầm mắt xích: ở tập Một Cái Tivi, lượt cắt cho gọn đã làm mất câu "chưa xem trọn một tập nào" và soát chốt bắt được.
+- Bản đem trình mà chưa qua soát chốt thì nói rõ là chưa, và chỗ nào đổi sau lượt soát cuối (bản 8 của tập Một Cái Tivi được duyệt ở đúng trạng thái này).
 - Còn lỗi CHẶN: không vá tiếp; trình người dùng lỗi còn lại. Có hướng dự phòng còn đạt thì đề nghị dùng nó; không thì đề nghị quay lại bước 3 hoặc sửa cái lệ.
 - Hai AI bất đồng: Claude đối chiếu câu chữ và thứ tự thông tin người xem nhận, ghi theo bên nào và vì sao.
 
@@ -205,12 +209,14 @@ Tập khép lại ở nhà: Xôi ghi một dòng vào cuốn vở bản đồ h�
 - **Cài cắm miếng hài và câu nhiều nghĩa dễ đoán; trần độ dài dưới 3 phút** (18/12/2026).
 - **Chỉ chuyện cũ bị bỏ, luật làm việc và kiểm duyệt thì giữ** (18/12/2026): muốn đổi một luật thì trao đổi với người dùng trước.
 
+Thay đổi quy trình ở bản 18/12 do bên kiểm duyệt đề xuất sau phản biện của ChatGPT và Gemini, đã báo người dùng, chưa được người dùng duyệt riêng từng điểm: đoán mù ba phiên Gemini cộng một phiên ChatGPT đối chứng; lượt chỉnh nhỏ và soát chốt; bảy câu kiểm cái lệ; ngưỡng nguồn của bảng A; cách khép tập bằng cuốn vở. Người dùng phản đối điểm nào thì sửa điểm đó.
+
 Lịch sử (không còn dùng, giữ để khỏi lặp lại câu hỏi): tờ điều 13 bị xé, dòng "Đã kiểm chứng", màu đỏ chỉ dành cho bút của mẹ, chữ in trên tờ nội quy, nhãn "Điều số X". Tất cả thuộc chuyện chung cư.
 
 ## Nhật ký sửa skill
 
 - 15/12/2026: bản đầu. Khung ghép, sổ manh mối, review logic, viet-nhu-nguoi kèm luật cấm, câu hỏi gợi ký ức (thắng 3 trên 3 truyện với cả hai giám khảo ở vòng thử mù 4). Chuyển giọng Bắc; ngân sách chữ theo tốc độ đo của giọng Minh Khôi.
 - 16/12/2026: người dùng chốt xưng "tôi". Thay chấm điểm bằng phép thử và luật dừng; thêm bước chọn lời giải, khoá đáp án, mạch mùa, thế giới miền Bắc, vòng học khán giả, ba file prompt cho ChatGPT và Gemini. Nguồn: phép đoán mù trên tập điều 9 (cả hai AI đoán trúng lời giải từ nửa đầu), phản biện của ChatGPT về quy trình và của Gemini về khán giả.
-- 18/12/2026: đổi sang thế giới hành tinh ký ức sau khi người dùng duyệt kịch bản tập Một Cái Tivi. Thêm bước tra ký ức (cả âm thanh), bảy câu kiểm cái lệ, sáu luật thế giới, tiêu chí "nhà tôi cũng thế", ba kiểu cài cắm, nét hoạt bát của Xôi, luật đặt tên. Đoán mù thành ba phiên Gemini với ngưỡng 2 trên 3; thêm lượt chỉnh nhỏ và soát chốt bản đem trình; trần độ dài dưới 3:00; gọi thẳng agy.exe và kiểm câu trả lời có nhắc lại câu hỏi. Mẫu đổi sang tập Một Cái Tivi. Nguồn: năm lượt thử trên tập ấy (đoán mù 1/3, 3/3, 0/3, 1/3, 0/3), các lời người dùng ngày 18/12, bóc tách cơ chế của hai kênh cùng thể loại. Phần hình (cột chữ kích, góc máy, cỡ cảnh) sẽ ghi ở đợt sau, khi cách dựng được chốt.
+- 18/12/2026: đổi sang thế giới hành tinh ký ức sau khi người dùng duyệt kịch bản tập Một Cái Tivi. Thêm bước tra ký ức (cả âm thanh), bảy câu kiểm cái lệ, sáu luật thế giới, tiêu chí "nhà tôi cũng thế", ba kiểu cài cắm, nét hoạt bát của Xôi, luật đặt tên. Đoán mù thành ba phiên Gemini với ngưỡng 2 trên 3 và một phiên ChatGPT đối chứng; thêm lượt chỉnh nhỏ và soát chốt bản đem trình; trần độ dài dưới 3:00; gọi thẳng agy.exe và kiểm câu trả lời có nhắc lại câu hỏi. Mẫu đổi sang tập Một Cái Tivi. Nguồn: năm lượt thử trên tập ấy (đoán mù 1/3, 3/3, 0/3, 1/3, 0/3), các lời người dùng ngày 18/12, bóc tách cơ chế của hai kênh cùng thể loại. Bản này đã qua một lượt phản biện của ChatGPT (11 lỗi chặn về quy trình) và Gemini (6 lỗi chặn về người viết và prompt); các lỗi chặn đã sửa, trừ hai chỗ không theo Gemini có ghi lý do ở phep-thu.md. Phần hình (cột chữ kích, góc máy, cỡ cảnh) sẽ ghi ở đợt sau, khi cách dựng được chốt.
 
 Nguồn ý tưởng: nhịp đo của [In This Town story skill](https://github.com/viewgum/in-this-town-story-skill) (CC BY 4.0); sổ cài và trả, chốt dữ kiện từ webnovel-writer và graphify-novel (chỉ mượn ý); sửa giọng bằng [viet-nhu-nguoi](https://github.com/anhnx000/viet-nhu-nguoi) (MIT).

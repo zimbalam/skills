@@ -14,7 +14,7 @@ Làm cho mọi hành tinh, trước khi nghĩ lời giải. Lý do, bằng lời
 File `ky-uc-tra-cuu.md` trong thư mục của hành tinh, gồm:
 
 - **Giới hạn phải nói thật:** đã đọc bao nhiêu bài, bao nhiêu bình luận, phần nào chưa đọc được.
-- **Bảng A, nhiều nguồn cùng kể** (dùng làm nền của tập): ký ức, số nguồn, miền của nguồn, nguồn.
+- **Bảng A, nhiều nguồn cùng kể** (dùng làm nền của tập): ký ức, số nguồn độc lập, miền của nguồn, nguồn. Vào bảng A khi có ít nhất ba nguồn độc lập, thuộc ít nhất hai nhóm nguồn (bài hồi ức, bình luận người xem, tư liệu về đồ vật), và ít nhất một nguồn xác định được là miền Bắc. Bài đăng lại, bài trích lại, nhiều bài cùng dẫn một nhân chứng, hay bình luận chỉ nhắc lại nội dung video thì gộp làm một nguồn.
 - **Bảng B, một đến hai nguồn:** dùng được, nhưng là chi tiết riêng, không kể như "ai cũng thế".
 - **Câu cửa miệng** người ta thật sự nói ("được chưa?", "chưa được", "nữa đi").
 - **Âm thanh của ký ức** và cách đã kiểm.
@@ -25,7 +25,11 @@ File `ky-uc-tra-cuu.md` trong thư mục của hành tinh, gồm:
 
 ## Luật
 
-- Số nguồn là thước đo. Chi tiết làm nền của tập phải ở bảng A. Lời giải được phép dựa trên một chi tiết ở bảng B nếu nó hợp lý với phần nền (lời giải tập Một Cái Tivi, người xoay ăng-ten phải đứng giữ cột tới hết chương trình, chỉ có một bài kể).
+- Số nguồn độc lập là thước đo; số bài đã đọc không chứng minh một chi tiết là phổ biến. Chi tiết làm nền của tập phải ở bảng A.
+- Một chi tiết ở bảng B được dùng làm tình huống riêng của một người trong truyện, không kể như chuyện nhà nào cũng thế (tập Một Cái Tivi: người xoay ăng-ten phải đứng giữ cột tới hết chương trình, chỉ một bài kể).
+- Với lời giải, tách từng mắt xích thành ba loại và ghi rõ trong file đáp án: ký ức có nguồn; cơ chế ngoài đời đã kiểm riêng (gió làm lệch ăng-ten, đứng xa không nghe rõ tiếng hô); hư cấu của tập (cái lối hai viên gạch, lệ cấm hét). Phần hư cấu không được kể bằng giọng "hồi đó ai cũng".
+- Nguồn kể trái nhau thì ghi cả hai và không dùng chi tiết đó làm nền. Không tìm được nguồn miền Bắc thì chi tiết ở lại bảng B.
+- Không đạt mức tra dự kiến (dưới 10 bài hoặc không có bình luận để đọc) thì ghi rõ ở mục giới hạn và báo người dùng trước khi viết; đề tài quá ít nguồn thì đề nghị đổi hành tinh.
 - Chi tiết không nguồn thì bỏ, kể cả khi nghe rất thật.
 - Ghi miền của từng chi tiết: thế giới truyện là miền Bắc, chi tiết chỉ có ở miền khác thì không dùng.
 - Không nêu tên đài, tên hãng, tên người dẫn chương trình thật trong lời. Tên nhân vật truyện cổ hoặc bộ phim cả thế hệ cùng xem thì được nhắc trong lời, theo giới hạn ghi ở bước 5 của SKILL.md.
