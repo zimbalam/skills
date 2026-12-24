@@ -11,14 +11,14 @@
 
 ## Luật của người làm (mục B)
 
-- Mỗi vai đưa hai tới ba ứng viên, kèm một đề xuất.
-- Thu nháp và gửi bản chính là hai việc khác nhau. Được thu từng đoạn và ghép NHÁP cả tập khi còn vai chưa được chọn, dùng giọng tạm có ghi nhãn "tạm, chưa chọn" trong bảng ghép (tập 3 đã ghép nháp khi vai mẹ còn dùng giọng tạm). Bản gửi người dùng DUYỆT thì mọi vai phải có lời chọn; riêng vai phụ một, hai câu được gửi chọn ngay trong cùng tin với bản lời dẫn, và tin phải nói rõ vai nào trong bản đó đang là giọng tạm.
+- Mỗi vai đưa hai tới ba ứng viên thư viện, kèm một đề xuất. Mọi giọng người dùng tự tạo hợp lệ cho vai đó được gửi kèm, không tính vào số này và không bị cắt bớt cho vừa số.
+- Thu nháp và gửi bản chính là hai việc khác nhau. Được thu từng đoạn và ghép NHÁP cả tập khi còn vai chưa được chọn, dùng giọng tạm có ghi nhãn "tạm, chưa chọn" trong bảng ghép (tập 3 đã ghép nháp khi vai mẹ còn dùng giọng tạm). Bản gửi người dùng DUYỆT thì mọi vai phải có lời chọn; riêng vai phụ một, hai câu được gửi chọn ngay trong cùng tin với bản lời dẫn, và tin phải nói rõ vai nào trong bản đó đang là giọng tạm. Bản như vậy là bản CHỜ CHỌN GIỌNG, chưa phải bản chính: các dòng của vai đó trong bảng ghép ghi trạng thái "giọng tạm, chờ chọn" (trạng thái này chỉ được có trong bản loại này). Người dùng chọn đúng giọng tạm đó thì đổi trạng thái, kiểm lại bảng nguồn theo mục 5 của skill, và khi ấy bản mới thành bản chính; họ chọn giọng khác thì thu lại các câu của vai và ghép bản mới, mã mới.
 
 ## Trước khi thu bản thử
 
 1. Lập bảng vai từ file khoá: tên vai, tuổi, quan hệ, số câu, câu khó nhất của vai (câu hô, câu reo, câu chốt). Vai chỉ có một câu vẫn là một vai.
 2. Câu thử là câu thật của vai trong kịch bản đã khoá, ưu tiên đoạn dài có đổi cảm xúc. Một giọng được 9 điểm trên câu ngắn tụt còn 5 khi đọc đoạn dài. Được thêm một câu ngoài kịch bản chỉ để nghe thử, và ghi rõ câu đó không có trong kịch bản.
-3. Loại ngay từ danh sách: giọng trùng tên một người kể chuyện có thật; giọng của công cụ người dùng chưa xác nhận quyền dùng; giọng nhân bản chưa có lời xác nhận trong file giọng series.
+3. Loại ngay từ danh sách: giọng thư viện trùng tên một người kể chuyện có thật; giọng của công cụ người dùng chưa xác nhận quyền dùng; giọng nhân bản chưa có lời xác nhận trong file giọng series.
 4. Giọng nhân bản của người dùng đã có lời xác nhận (ví dụ giọng cu Tí tập 1) là ứng viên hợp lệ cho vai trẻ con khác, nhưng KHÔNG đi qua vòng 1 và vòng 2 dưới đây. Nó chỉ qua máy kiểm hỏng kỹ thuật rồi tới thẳng tai người dùng ở dạng tệp gốc, ghi rõ tên giọng, đặt cạnh các ứng viên thư viện (mục 3 của skill). Gemini không chấm, không xếp hạng nó trước khi người dùng nghe. Loạt Tết đã để một giọng nhân bản lọt vào vòng nghe mù: đó là lỗi, không phải cách làm.
 
 ## Vòng 1: quét rộng
@@ -50,10 +50,10 @@ Vai bà nội: hai giọng thư viện bị loại, người dùng bảo "tự t
 
 1. Tạo giọng bằng Voice Design của ElevenLabs. Chỉ làm được qua phần bổ trợ ElevenLabs trên máy của người dùng: khoá API đang có thiếu quyền tạo giọng, và giọng thiết kế không gọi được qua Vibi.
 2. Mỗi vai viết một tới hai bản mô tả khác nhau, mỗi bản lấy ba giọng (bà nội: hai bản mô tả, sáu giọng; cụ Thọ: một bản, ba giọng). Chép nguyên mô tả vào thư mục của đợt (loạt Tết: `giong/thiet-ke-giong_24-12/mo-ta.md`).
-3. Nghe như vòng 2. Gửi hai tới ba bản mỗi vai.
+3. Nghe như vòng 2, chỉ với mẫu do người làm tạo. Mẫu do chính người dùng tạo thì không qua bước nghe này: chỉ qua máy kiểm hỏng kỹ thuật rồi tới thẳng tai họ. Gửi hai tới ba bản mỗi vai.
 4. Giọng được chọn phải lưu vào thư viện bằng mã giọng vừa tạo thì mới đọc được lời khác. Ghi mã giọng vào file khoá và file giọng series.
 5. Báo số credit ElevenLabs đã tốn và còn lại (9 giọng tốn 173).
-6. Cấu hình đọc của giọng thiết kế phải thử lại: giọng bà nội đọc bằng eleven_v3 thì nhanh và khô, bằng eleven_v4 stability 0,3 thì được (nhận xét của người làm và Gemini). Người dùng chọn MẪU giọng (bà nội A2, cụ Thọ C1); model đọc và mức stability là người làm chọn sau đó, nằm trong bản lời dẫn được duyệt cả bài.
+6. Cấu hình đọc của giọng thiết kế phải thử lại: giọng bà nội đọc bằng eleven_v3 thì nhanh và khô, bằng eleven_v4 stability 0,3 thì được (nhận xét của người làm và Gemini). Người dùng chọn MẪU giọng (bà nội A2, cụ Thọ C1): mục A chỉ ghi mẫu, phạm vi "giọng". Model đọc và mức stability là người làm chọn sau đó từ lượt thử đọc có mã trong nhật ký, ghi ở mục B; cấu hình mốc của vai chép từ dòng nhật ký của lượt thử đọc đó, không chép từ mẫu. Cấu hình ấy nằm trong bản lời dẫn được duyệt.
 
 ## Gửi người dùng
 
