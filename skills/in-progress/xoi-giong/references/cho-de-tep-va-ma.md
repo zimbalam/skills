@@ -9,7 +9,7 @@
 - Trong thư mục tập: `CHOT_tap<số>.md`, `SO_TEP_DUYET_tap<số>.md`, kịch bản đã duyệt, và `giong/` cho mọi thứ của khâu giọng.
 - Trong `giong/`: mỗi đợt gửi một thư mục con; tệp có mã duyệt ở đầu tên, hai chữ số (`T2-G-01_...`); tệp gốc của đợt đó nằm chung trong MỘT zip, sổ ghi sha của từng tệp bên trong.
 - File giọng đã chốt của series: `giong/GIONG_CHOT_hanh_tinh.md` trong thư mục tập 1, và chỉ có một tệp đó (ngày 25/12/2026 nó đã có các vai tập 2 và dẫn sang file khoá tập 3 tới 5; `tet-2027/giong/` không có bản sao). Tập sau đọc tệp này và thêm dòng vào chính nó khi có vai mới được chốt; không chép thành bản riêng.
-- Lời người dùng xác nhận quyền dùng giọng nhân bản nằm trong file giọng series và trong sổ tập 1. Giọng đã có lời xác nhận thì không hỏi lại; giọng nhân bản mới thì hỏi.
+- Lời người dùng xác nhận quyền dùng giọng nhân bản nằm trong file giọng series và trong sổ tập 1. Giọng đã có lời xác nhận thì không hỏi lại; giọng nhân bản mới thì hỏi. Giọng thu qua Vibi (MiniMax và ElevenLabs) được dùng cho video đăng công khai theo lời người dùng 22/12/2026 10:56; khi tập đi tới gói đăng, mỗi giọng và mỗi công cụ có một dòng trong sổ giấy phép của gói (luật A14), nên bàn giao của khâu giọng phải liệt kê đủ: vai, công cụ, model, giọng thư viện hay nhân bản hay thiết kế.
 - Bàn giao của khâu giọng: `/mnt/project-files/tiktok/ban-giao/`.
 
 ## Mã đã chạy ở tập 1

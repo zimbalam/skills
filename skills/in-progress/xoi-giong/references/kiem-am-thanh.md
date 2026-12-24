@@ -40,6 +40,7 @@ Máy chép lời sai một chữ chưa phải là giọng đọc sai. Whisper ch
 - Việc của Gemini: chép mù câu khó; so cặp; nghe trọn bản ghép tìm chỗ hụt nhịp, mối nối lộ, âm lượng nhảy.
 - Mỗi phiên so cặp có một cặp A-A (hai bản giống hệt) và một tệp bẫy khác hẳn chất giọng. Phiên chỉ tính khi Gemini chỉ đúng cả cặp A-A lẫn tệp bẫy; trượt một trong hai thì bỏ cả phiên.
 - Phiên nào không mô tả âm thanh theo mốc giây, chỉ trả bản chép lời, hoặc trả rỗng: bỏ, ghi "chưa nghe được". Gemini hay như vậy với mp3 dài và với tệp rất ngắn.
+- Lượt nghe trọn bản ghép đi kèm một đoạn thử riêng có lỗi cài sẵn (mất tiếng, sai chữ, lặp câu), theo luật Gemini của dự án: Gemini không bắt được lỗi cài thì lượt nghe đó không tính. Tệp gửi nghe là tệp sạch; đoạn thử là tệp riêng. Mỗi lượt gọi ghi vào sổ Gemini của dự án.
 - Tệp cho Gemini chỉ được cân bằng hệ số nhân. Nhận xét của Gemini trên tệp đã nén chỉ là gợi ý nên thử gì trước.
 - Kết quả thô lưu kèm sha của tệp đã nghe. Bản ghép đổi thì kết quả cũ không còn tính.
 - Gemini không được loại giọng thay người dùng, và không được dùng để đổi lượt người dùng đã chọn.
