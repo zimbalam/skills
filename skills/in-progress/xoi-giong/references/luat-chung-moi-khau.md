@@ -8,7 +8,7 @@ Nguồn: các lần người dùng bắt lỗi ngày 18/12/2026. "khâu nào cũ
 
 Một file cho mỗi tập, tên `CHOT_tap<số>.md`, nằm ở gốc thư mục của tập. Đọc nó trước mọi việc, kể cả việc nhỏ.
 
-- **Mục A, người dùng đã chốt.** Mỗi dòng: điều được chốt, nguyên văn lời người dùng, giờ, mã tệp liên quan. Bắt buộc làm đúng từng dòng.
+- **Mục A, người dùng đã chốt.** Mỗi dòng: điều được chốt, nguyên văn lời người dùng, giờ, mã tệp liên quan. Bắt buộc làm đúng từng dòng. Dòng nào chốt về giọng của một vai thì ghi thêm phạm vi: "giọng" (họ chọn một giọng qua bản thử) hay "cấu hình" (họ chốt cả cách đọc: model, tốc độ, thông số). Chỉ khoá đúng thứ người dùng đã nói; phần còn lại là của người làm và ghi ở mục B.
 - **Mục B, người làm tự quyết, người dùng chưa chốt.** Mỗi dòng ghi ai quyết và vì sao. Không được trình bày một dòng của mục B như quyết định của người dùng. Khâu sau thấy dòng mục B chạm vào việc của mình thì nhắc lại nó khi gửi sản phẩm, để người dùng có dịp chốt hoặc đổi.
 - Ghi vào file ngay trong lượt người dùng chốt, ở bất kỳ khâu nào (chọn lời giải, duyệt kịch bản, chọn giọng, chọn tranh), không đợi tới cuối.
 - Người dùng đổi một điều đã chốt: không xoá dòng cũ; ghi "hết hiệu lực từ <giờ>, thay bằng dòng <...>" và thêm dòng mới.
