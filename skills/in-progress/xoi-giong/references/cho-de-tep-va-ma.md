@@ -48,7 +48,7 @@ Tệp khoá và sổ tệp của loạt Tết nằm trong `tet-2027/kich-ban/<t�
 
 - Thu qua kết nối Vibi Voice (người dùng 23/12/2026: "sau không cần phải đăng nhập ở profile nữa"). Chỉ khi kết nối không làm được việc (ví dụ model không có trong kết nối) mới thu trên máy của người dùng, trong trình duyệt riêng của kênh đã đăng nhập sẵn. Trang đòi đăng nhập thì dừng và nhờ người dùng; không tự đăng nhập, không gõ mật khẩu.
 - Gemini: gọi `agy.exe` trực tiếp, kèm tệp âm thanh; kiểm rằng câu trả lời nhắc lại đúng câu hỏi. Mẫu lời hỏi nằm trong `gem_tap.py`.
-- ChatGPT: Codex CLI, phiên mới, luôn ghi model và mức suy nghĩ (astra xhigh, không dùng ultra). Soát mã thì đưa mã và bảng, hỏi từng câu có số. Nghe thì đưa tệp âm thanh và bản lời, hỏi chữ sai và tiếng thừa theo mốc giây.
+- ChatGPT: Codex CLI, phiên mới, luôn ghi model và mức suy nghĩ (astra xhigh, không dùng ultra). Soát mã thì đưa mã và bảng, hỏi từng câu có số. Nghe thì đưa tệp âm thanh và bản lời, hỏi chữ sai và tiếng thừa theo mốc giây. Cờ của `codex exec` (người dùng, 28/12/2026): lượt soát mã, soát chữ, soát ảnh bắt buộc có `--ephemeral`, viết ngay trong mã chạy, để phiên không lưu lên ổ C. Lượt NGHE thì không dùng cờ này: lưu phiên, chạy xong nén tệp phiên và bản đọc nhật ký sang ổ D, không tự xoá bản ở ổ C. Bằng chứng đã nghe là phần tử `input_audio` trong tệp phiên (đọc JSON, cộng số giây cho từng tệp); luồng lỗi của lệnh có lượt không ghi giây tiếng nào dù model nghe thật.
 - Khoá API đọc từ biến môi trường của máy; không in, không chép vào tệp.
 
 ## Trả số liệu cho khâu kịch bản

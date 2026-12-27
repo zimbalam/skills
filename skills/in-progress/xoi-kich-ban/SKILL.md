@@ -24,7 +24,7 @@ Mỗi AI một việc khác nhau. Các phiên đoán mù là một phép đo l�
 
 **Gọi AI.** Mỗi lượt một phiên mới, bắt đầu với ngữ cảnh trống, chạy trong một thư mục tạm trống, không kèm nhận xét của bên kia. Prompt mở bằng câu cấm dùng công cụ. Dùng nguyên các file prompt trong `references/`: mỗi ràng buộc trong đó sinh ra từ một lỗi thật của chính AI ấy, nên không rút gọn khi gọi.
 
-- ChatGPT, việc suy luận (soát logic, kiểm mắt xích, soát chốt): `codex exec --skip-git-repo-check -s read-only -m gpt-6.3-astra -c model_reasoning_effort="high" -o out.md - < prompt.txt`
+- ChatGPT, việc suy luận (soát logic, kiểm mắt xích, soát chốt): `codex exec --ephemeral --skip-git-repo-check -s read-only -m gpt-6.3-astra -c model_reasoning_effort="high" -o out.md - < prompt.txt`. Cờ `--ephemeral` là bắt buộc cho mọi lượt Codex không nghe (người dùng, 28/12/2026): phiên không lưu lên ổ C. Lưu prompt, câu lệnh và `out.md` ở ổ D ngay lúc chạy, vì lượt kiểu này không mở lại được.
 - Gemini, đoán mù và mắt khán giả: gọi thẳng `agy.exe` với `--model gemini-4-neon-high --mode plan --sandbox --print-timeout 300s`. Đặt prompt vào một file trong thư mục tạm; câu lệnh gọi chỉ nói "đọc đúng file prompt này rồi làm theo, ngoài ra không dùng công cụ nào". Không đưa prompt nhiều dòng qua một lớp shell trung gian: ngày 18/12/2026 cách đó chỉ chuyển đi dòng đầu, Gemini trả lời mà chưa hề thấy câu hỏi.
 - Trước khi tin một câu trả lời, kiểm phần đầu của nó có nhắc lại đúng các câu hỏi đã đánh số không. Cả ba file prompt đều có sẵn câu yêu cầu nhắc lại. Không nhắc lại thì coi như chưa nhận đủ prompt, chạy lại một lần.
 - Luôn ghi tên model trong lệnh và đọc tên model ở dòng đầu phiên, không tin lời model tự nhận. Bảng chia model của dự án đổi thì theo bảng mới.
